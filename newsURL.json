@@ -1,9 +1,15 @@
 [
 {
-    "title": "트럼프 '미군철수 엄포'에…李대통령 \"대한민국 스스로 방어할 것\"",
-    "company": "노컷뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/cb/2026/12/19/202612190811361745_0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03831?sect=sisa&list=rank&cate=interest"
+    "title": "고려대 뉴스 공유 뒤…\"MBC는 왜 못하나\" 저격한 자사 아나운서",
+    "company": "중앙일보",
+    "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/76ebac8c-ee77-4e19-bdb7-3f828ec7b511.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10283?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "조희대 탄핵에 방학 잊은 대학가…서울 7개 대학서 학생총회 움직임",
+    "company": "이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/ed/2026/12/19/PS26121901002329800244281.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09286?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "\"고대생 2000명이 남기고 간 쓰레기를 봐\"…새벽까지 광장 지켰던 학생들, 떠난 자리 보니",
@@ -12,22 +18,16 @@
     "newsURL": "https://m.news.nate.com/view/20261219n04688?sect=sisa&list=rank&cate=interest"
 },
 {
+    "title": "트럼프 '미군철수 엄포'에…李대통령 \"대한민국 스스로 방어할 것\"",
+    "company": "노컷뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/cb/2026/12/19/202612190811361745_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n03831?sect=sisa&list=rank&cate=interest"
+},
+{
     "title": "고려대 학생들 질문 전한 SBS…김정현 MBC 아나운서 \"우린 왜 못하나\" 작심 발언",
     "company": "매일경제",
     "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/news-p.v1.20261219.0624c390d35d4d2cb99c60695ef4871e_P1.jpg",
     "newsURL": "https://m.news.nate.com/view/20261219n02423?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "李대통령, 지방이전 반발 한은에 \"공공기관 이전 불가피, 협조하길\"",
-    "company": "아시아경제",
-    "image": "https://news.nateimg.co.kr/orgImg/ae/2026/12/19/ae_1797640326046_149704_0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04652?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
-    "company": "연합뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/yt/2026/12/19/PYH2026121602190001300_P2.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04917?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "'고대 선배' 김상욱 울산시장, 대법원장 탄핵 규탄 결의한 후배들에 \"자랑스럽다\"[세상&]",
@@ -36,16 +36,52 @@
     "newsURL": "https://m.news.nate.com/view/20261219n07615?sect=sisa&list=rank&cate=interest"
 },
 {
+    "title": "\"요즘 누가 나이키 신나요\" 이런 사람 많더니…운동화 제왕의 몰락, 어디까지 ",
+    "company": "헤럴드경제",
+    "image": "https://news.nateimg.co.kr/orgImg/hr/2026/12/19/news-p.v1.20260908.958183de6fff4d93bd3e6384cfe0ed77_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10714?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "'20시간 표류' 한국인 엄마와 아들 구조…필리핀 해경에 감사장",
+    "company": "연합뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/yt/2026/12/19/MYH20261216014500704_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10647?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "李대통령, 지방이전 반발 한은에 \"공공기관 이전 불가피, 협조하길\"",
+    "company": "아시아경제",
+    "image": "https://news.nateimg.co.kr/orgImg/ae/2026/12/19/ae_1797640326046_149704_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04652?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "여야 매번 싸우더니 연봉 협상땐 합 잘맞네…내년 448만원 또 오른다",
+    "company": "매일경제",
+    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/rcv.YNA.20261202.PYH2026120221090001300_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09838?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "한동훈 \"이 나라 미치도록 지키고 싶다…민주당 불타게 될 것\" ",
+    "company": "더팩트",
+    "image": "https://news.nateimg.co.kr/orgImg/ss/2026/12/19/202625771797666466.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10296?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
+    "company": "연합뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/yt/2026/12/19/PYH2026121602190001300_P2.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04917?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "김어준 \"고대생 98% 아닌 모인 사람의 98%…숫자에 속으면 안돼\"",
+    "company": "헤럴드경제",
+    "image": "https://news.nateimg.co.kr/orgImg/hr/2026/12/19/news-p.v1.20260714.7ab495e6b72e4f109fb14e84188beec2_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10061?sect=sisa&list=rank&cate=interest"
+},
+{
     "title": "李대통령에 \"이 사람\"…트럼프, 옆 세우고 30분 '나홀로 라이브 쇼'",
     "company": "중앙일보",
     "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/ovp_1922d9af-f555-427b-a738-326b8547d242.jpg",
     "newsURL": "https://m.news.nate.com/view/20261219n05052?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "10대 알바생 약물 먹여 성폭행한 카페 사장…알고 보니 6년 전에도",
-    "company": "한국경제TV",
-    "image": "https://news.nateimg.co.kr/orgImg/ht/2026/12/19/A202612190018_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05036?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "트럼프 \"韓, 공짜 軍지원 받고 적자 안겨\"…주한미군 철수 거론",
@@ -54,34 +90,10 @@
     "newsURL": "https://m.news.nate.com/view/20261219n02745?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "햄버거로 민주주의 매수?…고대 학생총회 비판한 여권 인사들 논란",
-    "company": "뉴시스",
-    "image": "https://news.nateimg.co.kr/orgImg/ns/2026/12/19/NISI20260707_0021353253_web.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04758?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"서울을 거대한 헬스장으로\"…오세훈이 2030년까지 만든다는 이것",
-    "company": "머니투데이",
-    "image": "https://news.nateimg.co.kr/orgImg/mt/2026/12/19/mt_1797654364578_949946_0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07398?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"물병 던지는 여야와 대비\"…고대가 보여준 '민주화 이후 민주주의'",
-    "company": "중앙일보",
-    "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/d3740e7c-d45a-4ac9-a35c-5849ca8bb992.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01587?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "트럼프 \"미군 떠날수도\" 李 \"한국 스스로 방어\"…한미회담 날선 신경전(종합)",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271609_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03830?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "대학가 '탄핵 규탄' 확산에…與 내부도 자성론 \"무책임했다\"",
+    "title": "10대 알바생 약물 먹여 성폭행한 카페 사장…알고 보니 6년 전에도",
     "company": "한국경제TV",
-    "image": "https://news.nateimg.co.kr/orgImg/ht/2026/12/19/A202612190024_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06764?sect=sisa&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/ht/2026/12/19/A202612190018_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05036?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "\"쓸 돈이 없다…새 옷도, 커피도 사치\" 중산층 비명이 번진다",
@@ -90,46 +102,46 @@
     "newsURL": "https://m.news.nate.com/view/20261219n00279?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "MB \"지금은 싸울 때…이재명 정부 맞서 총공격 나서달라\"",
+    "title": "햄버거로 민주주의 매수?…고대 학생총회 비판한 여권 인사들 논란",
+    "company": "뉴시스",
+    "image": "https://news.nateimg.co.kr/orgImg/ns/2026/12/19/NISI20260707_0021353253_web.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04758?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"尹계엄 비판했기에 曺탄핵 비판\"…분노한 대학가, 밤새워 규탄 목소리",
     "company": "매일경제",
-    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/news-p.v1.20261218.0ab4ea6192ce4e35979b5c492e9ad82c_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03763?sect=sisa&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/news-p.v1.20261218.92813631e07748d6bb90d70d0d91f02c_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n10420?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "\"언니 좋아해요\" 선배 여경 강제추행·폭행 30대 여경…2심도 징역 3년",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/6822458_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03663?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"치킨 먹을 때마다 보이던 건데\"…쓰레기인 줄 알았던 튀김 부스러기 '반전'",
+    "title": "\"노 재팬한다며, 어이없다\" 한국서 품절 대란 일어나자…日 누리꾼들 비꼰 '장난감 오픈런'",
     "company": "서울경제",
-    "image": "https://news.nateimg.co.kr/orgImg/se/2026/12/19/news-p.v1.20261218.28a62b4812a44a1e8f87abdfe7f0d239_P1.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n08220?sect=sisa&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/se/2026/12/19/news-p.v1.20261219.e96ed1038f394acf8a3da1878013d0e2_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n11071?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "블로그 5300여건 비공개·유튜브 폐쇄…한준호, 페이스북도 잠갔다",
-    "company": "세계일보",
-    "image": "https://news.nateimg.co.kr/orgImg/sg/2026/12/19/20261219504874.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07942?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "서울대도 '대법원장 탄핵 규탄' 총회 소집 요구…20일 개최 여부 결정",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/4246682_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05233?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "트럼프 '주한미군 철수' 가능성 거론…\"공짜 군사지원 비용받아야\"",
+    "title": "\"서울을 거대한 헬스장으로\"…오세훈이 2030년까지 만든다는 이것",
     "company": "머니투데이",
-    "image": "https://news.nateimg.co.kr/orgImg/mt/2026/12/19/mt_1797631276437_361733_0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02422?sect=sisa&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/mt/2026/12/19/mt_1797654364578_949946_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07398?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "또 트럼프 취향 저격?…이 대통령이 건넨 '황금빛 선물'",
-    "company": "SBS",
-    "image": "https://news.nateimg.co.kr/orgImg/sv/2026/12/19/202251661_700.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08288?sect=sisa&list=rank&cate=interest"
+    "title": "장동혁, 조희대 탄핵 규탄 15㎞ 도보행진…\"이재명 내려올 때까지 싸울 것\"(종합)",
+    "company": "뉴스1",
+    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271760_high.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08584?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"참 이상하네\" 딸기값 4만원대서 1만원대로 '뚝'…호텔 뷔페는 줄줄이 인상",
+    "company": "아시아경제",
+    "image": "https://news.nateimg.co.kr/orgImg/ae/2026/12/19/ae_1797669904708_313529_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08963?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"부부라도 싫으면 거부할 수 있다\"…'성관계 의무' 없앤 법 통과한 이 나라",
+    "company": "매일경제",
+    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/news-p.v1.20261219.9475dffb0c5645faaf97d14c86323c30_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n09847?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "'공부해서 뭐해, 장관할래?' '너 한준호야?'…국민 비판에도 일방통행",
@@ -138,10 +150,58 @@
     "newsURL": "https://m.news.nate.com/view/20261219n08327?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "통화 중 과속해 70대 숨지게 했지만…'무죄' 확정받은 운전자",
+    "title": "MB \"지금은 싸울 때…이재명 정부 맞서 총공격 나서달라\"",
     "company": "매일경제",
-    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/news-p.v1.20261219.47ed1c27837a4b039ee03e7286b47956_P1.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n03976?sect=sisa&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/news-p.v1.20261218.0ab4ea6192ce4e35979b5c492e9ad82c_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n03763?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "대학가 '탄핵 규탄' 확산에…與 내부도 자성론 \"무책임했다\"",
+    "company": "한국경제TV",
+    "image": "https://news.nateimg.co.kr/orgImg/ht/2026/12/19/A202612190024_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06764?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"물병 던지는 여야와 대비\"…고대가 보여준 '민주화 이후 민주주의'",
+    "company": "중앙일보",
+    "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/d3740e7c-d45a-4ac9-a35c-5849ca8bb992.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n01587?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"몰랐으면 기습 발표하려 했나\"…한은 노조, 지방 이전 공개토론 요구",
+    "company": "이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/ed/2026/12/19/PS26121901002330600244361.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09883?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"정직원 기념 저녁\" 10대 알바생에 약물 먹여 성폭행한 업주…6년 전 성범죄도 발각",
+    "company": "서울신문",
+    "image": "https://news.nateimg.co.kr/orgImg/no/2026/12/19/SSC_20250418162323_V.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09350?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "트럼프 \"미군 떠날수도\" 李 \"한국 스스로 방어\"…한미회담 날선 신경전(종합)",
+    "company": "뉴스1",
+    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271609_high.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n03830?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "후쿠시마 원전 폭발 40분 전 극적 이륙…\"정말 감사했습니다\" HL 안양, 아시아나에 특별한 작별 인사",
+    "company": "경향신문",
+    "image": "https://news.nateimg.co.kr/orgImg/kh/2026/12/19/news-p.v1.20261219.62e83235b7c8486596946d3464a5c6d2_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n09616?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "이 대통령 앞에서 '레임덕' 거론하자…\"아직 인기 많다\"",
+    "company": "JTBC",
+    "image": "https://news.nateimg.co.kr/orgImg/jt/2026/12/19/20261219184119525001.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10769?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"언니 좋아해요\" 선배 여경 강제추행·폭행 30대 여경…2심도 징역 3년",
+    "company": "뉴스1",
+    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/6822458_high.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n03663?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "조국 \"조희대 재제청 거부, 대통령보다 위에 서려는 위헌행위…\"",
@@ -150,10 +210,16 @@
     "newsURL": "https://m.news.nate.com/view/20261219n05300?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "버틴 사람이 제일 많이 잃었다…비트코인 '물린 돈' 535조 어쩌나",
-    "company": "이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/ed/2026/12/19/PS26121901002322800243581.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06596?sect=sisa&list=rank&cate=interest"
+    "title": "이명박, 생일 만찬서 \"지금은 싸울 때…이재명 정부 맞서 힘모아 총공격\"",
+    "company": "MBN",
+    "image": "https://news.nateimg.co.kr/orgImg/nt/2026/12/19/17976426866b25d9be3c8b6.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n05179?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "블로그 5300여건 비공개·유튜브 폐쇄…한준호, 페이스북도 잠갔다",
+    "company": "세계일보",
+    "image": "https://news.nateimg.co.kr/orgImg/sg/2026/12/19/20261219504874.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07942?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "이화여대 재학생들 '대법원장 탄핵' 학생총회 추진…요건 충족",
@@ -162,10 +228,52 @@
     "newsURL": "https://m.news.nate.com/view/20261219n07270?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "통화 중 과속…무단횡단 70대 숨지게 한 20대 '무죄'",
-    "company": "서울신문",
-    "image": "https://news.nateimg.co.kr/orgImg/no/2026/12/19/SSC_20261219080131_V.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n03683?sect=sisa&list=rank&cate=interest"
+    "title": "또 트럼프 취향 저격?…이 대통령이 건넨 '황금빛 선물'",
+    "company": "SBS",
+    "image": "https://news.nateimg.co.kr/orgImg/sv/2026/12/19/202251661_700.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08288?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "트럼프 '주한미군 철수' 가능성 거론…\"공짜 군사지원 비용받아야\"",
+    "company": "머니투데이",
+    "image": "https://news.nateimg.co.kr/orgImg/mt/2026/12/19/mt_1797631276437_361733_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02422?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "서울대도 '대법원장 탄핵 규탄' 총회 소집 요구…20일 개최 여부 결정",
+    "company": "뉴스1",
+    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/4246682_high.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05233?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "통화 중 과속해 70대 숨지게 했지만…'무죄' 확정받은 운전자",
+    "company": "매일경제",
+    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/news-p.v1.20261219.47ed1c27837a4b039ee03e7286b47956_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n03976?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "결혼 전에도 빚 1억 넘었는데…32세 아빠, 첫아이 태어나자 생긴 일",
+    "company": "헤럴드경제",
+    "image": "https://news.nateimg.co.kr/orgImg/hr/2026/12/19/news-p.v1.20260615.fd89906814ba4fb2bb0cb1cfb9015bff_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08306?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "버틴 사람이 제일 많이 잃었다…비트코인 '물린 돈' 535조 어쩌나",
+    "company": "이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/ed/2026/12/19/PS26121901002322800243581.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06596?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "'골프 회동' 묻자 李 보며 \"부인이 잘 친다던데\"…트럼프, 김혜경 여사 실력 언급까지",
+    "company": "세계일보",
+    "image": "https://news.nateimg.co.kr/orgImg/sg/2026/12/19/20261219505248.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08755?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "李대통령 모교 중앙대도…21일 '조희대 탄핵' 학생총회 개최",
+    "company": "뉴스1",
+    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271894_high.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09009?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "'진상 민원인이 그리워요'…요즘 공무원들 멘붕에 빠진 이유",
@@ -180,22 +288,34 @@
     "newsURL": "https://m.news.nate.com/view/20261219n05840?sect=sisa&list=rank&cate=interest"
 },
 {
+    "title": "대법원장은 책임 다했나, 국회는 선 넘었나…대학가 가른 '조희대 탄핵' [어떻게 생각하십니까]",
+    "company": "세계일보",
+    "image": "https://news.nateimg.co.kr/orgImg/sg/2026/12/19/20261219504567.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07854?sect=sisa&list=rank&cate=interest"
+},
+{
     "title": "李대통령 \"트럼프 요청대로 국방비 GDP 3.5%로 증액 중…韓 스스로 방어\"",
     "company": "뉴스1",
     "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271561_high.jpg",
     "newsURL": "https://m.news.nate.com/view/20261219n02756?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "이명박, 생일 만찬서 \"지금은 싸울 때…이재명 정부 맞서 힘모아 총공격\"",
-    "company": "MBN",
-    "image": "https://news.nateimg.co.kr/orgImg/nt/2026/12/19/17976426866b25d9be3c8b6.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n05179?sect=sisa&list=rank&cate=interest"
+    "title": "통화 중 과속…무단횡단 70대 숨지게 한 20대 '무죄'",
+    "company": "서울신문",
+    "image": "https://news.nateimg.co.kr/orgImg/no/2026/12/19/SSC_20261219080131_V.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n03683?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "결혼 전에도 빚 1억 넘었는데…32세 아빠, 첫아이 태어나자 생긴 일",
-    "company": "헤럴드경제",
-    "image": "https://news.nateimg.co.kr/orgImg/hr/2026/12/19/news-p.v1.20260615.fd89906814ba4fb2bb0cb1cfb9015bff_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08306?sect=sisa&list=rank&cate=interest"
+    "title": "'사람 죽었는데' 들끓는 뉴욕…\"우린 모두 재키다!\" 추모 물결",
+    "company": "JTBC",
+    "image": "https://news.nateimg.co.kr/orgImg/jt/2026/12/19/20261219195158321001.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11156?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"이제 겨울답네\" 서울 체감 -9℃…내일은 추위 속 많은 눈",
+    "company": "YTN",
+    "image": "https://news.nateimg.co.kr/orgImg/yn/2026/12/19/202612191911288806_t.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10945?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "\"지금이 삼전닉스 팔 수 있는 가장 비싼 가격…회복까지 30년\" 전문가 경고 ",
@@ -204,202 +324,22 @@
     "newsURL": "https://m.news.nate.com/view/20261219n05229?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "4시간 주차했더니 \"33만원입니다\"…'서울 주차비는 양반' 소리 나오는 파리에 무슨 일이",
-    "company": "서울경제",
-    "image": "https://news.nateimg.co.kr/orgImg/se/2026/12/19/news-p.v1.20261218.d108d263b6a24f769190ad6249d28352_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03132?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "주취신고로 '쓰레기집' 초등생 발견…\"母처벌하면 아이 상처\" 경찰은 '가정 살리기' 택했다",
-    "company": "헤럴드경제",
-    "image": "https://news.nateimg.co.kr/orgImg/hr/2026/12/19/news-p.v1.20261219.736ee15560d54918a9deae6be16a698f_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05617?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "매달 1천만원 벌면서 기초생활비 타낸 무속인…1심 집행유예",
-    "company": "연합뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/yt/2026/12/19/2021011_0518_P2.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02588?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "李 앞에서 골프 스윙 선보인 트럼프…\"골프보다 비즈니스\"",
-    "company": "이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/ed/2026/12/19/PS26121901002309100242211.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03321?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "국회의 견제? 사법부 압박?…대학가 달군 '조희대 탄핵' [어떻게 생각하십니까]",
-    "company": "세계일보",
-    "image": "https://news.nateimg.co.kr/orgImg/sg/2026/12/19/20261219504567.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07854?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "주한미군 숫자 또 부풀린 트럼프…2만8500명인데 \"4만5000명\"",
-    "company": "동아일보",
-    "image": "https://news.nateimg.co.kr/orgImg/do/2026/12/19/135229457.1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04434?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"고대생들 탄핵찬반 모두 경청, 우경화라니\"…與 시국선언 비난에 분노한 진중권",
-    "company": "파이낸셜뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/fn/2026/12/19/202402141840279529_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04325?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"죽어도 이해 못 하겠다\"는 김건희…법원이 인정한 주가조작의 전말[사건 플러스]",
-    "company": "한국일보",
-    "image": "https://news.nateimg.co.kr/orgImg/hi/2026/12/19/b8a758e6-eadc-40a4-af5e-6e86f078fa27.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04971?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"뭘 저딴 걸\" 손가락질 받던 임하룡 5억에 산 신사동 집, 130억 빌딩으로",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271642_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05228?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "젠슨 황과 다른 '아빠' 저커버그, 네 아이 아빠 됐다",
-    "company": "머니투데이",
-    "image": "https://news.nateimg.co.kr/orgImg/mt/2026/12/19/mt_1797659164588_634419_0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07054?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "박주미·한가인이 아시아나에 작별 인사를 건넨 이유 [김소연의 얼굴전략]",
-    "company": "한국경제",
-    "image": "https://news.nateimg.co.kr/orgImg/hk/2026/12/19/01.46787872.1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07262?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"올겨울 장사 망했네\"…망연자실 스키장, 1월에 오픈한다고?",
-    "company": "매일경제",
-    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/news-p.v1.20261219.39334fb56e7e4df584bacf51a58fc6d3_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05627?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "김구라 \"운명 이렇게 갈릴 수가\" 탄식…분당·일산 집값 격차 어땠길래",
-    "company": "중앙일보",
-    "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/108588f3-bfcb-4393-8eb2-aa0c3f603014.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01617?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "방 문 깨더니…산후조리원 침임해 산모들 추행한 男, 충격 행각",
-    "company": "중앙일보",
-    "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/ea547b85-4121-4506-9b64-3870b97f717d.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00579?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"불빛 보여요\"…선자령서 130m 추락한 50대, 10시간 만에 구조",
-    "company": "파이낸셜뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/fn/2026/12/19/202612190848544992_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06634?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "13세 여학생에 \"스쿼트 250회 실시\"…걷지도 못한 채 병원행",
-    "company": "한국경제",
-    "image": "https://news.nateimg.co.kr/orgImg/hk/2026/12/18/01.46789715.1.png",
-    "newsURL": "https://m.news.nate.com/view/20261218n28098?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "은행 달력만 탐나나요?…'개미' 취향 저격한 삼성운용 ETF 달력",
-    "company": "쿠키뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/ck/2026/12/19/kuk20261217000079.950x.8.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01539?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "'수능 만점자' 배출한 이 학교…서울대 의대 수시도 3명 합격",
-    "company": "매일경제",
-    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/18/news-p.v1.20261218.44bf039b674f4f0b9ba0ddabb4d06bc7_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n24260?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"햇반 다 떨어졌는데 어쩌지?\"…AI 비서에게 쇼핑 맡겨보니",
-    "company": "이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/ed/2026/12/18/PS26121801002266500237911.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n24473?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "연세대학교 편입학 시험에서 부정행위…초소형카메라 2건 적발",
-    "company": "MBN",
-    "image": "https://news.nateimg.co.kr/orgImg/nt/2026/12/19/17976520406b25fe489ba37.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07150?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "지하철에 8살 딸만 태우고 닫힌 문…\"이모랑 있자\" 승객 '감동'",
+    "title": "\"죽 대신 리조또 먹는다\"⋯나폴리 맛피아 손잡은 '샤브올데이', 56만명 몰렸다",
     "company": "아이뉴스24",
-    "image": "https://news.nateimg.co.kr/orgImg/in/2026/12/18/2883cad7e16df9.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n27107?sect=sisa&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/in/2026/12/19/9923e65fbf428c.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07464?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "트럼프 \"남북 정상 대화할 수 있길 바란다\"…남북 직접 소통 지지",
-    "company": "매일경제",
-    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/rcv.YNA.20261219.PYH2026121902220001300_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08077?sect=sisa&list=rank&cate=interest"
+    "title": "밤새 광장 지킨 고대생 2000명…정작 화제 된 건 따로 있었다",
+    "company": "이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/ed/2026/12/19/PS26121901002330800244381.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09893?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "전 국민 15만원 지급 거론…'K-보너스' 물가 불쏘시개 될라",
-    "company": "JTBC",
-    "image": "https://news.nateimg.co.kr/orgImg/jt/2026/12/18/20261218193508513001.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n28162?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "남편 차에 치인 중학생 과실 부각하려 온라인에 허위 사실 올린 30대",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271796_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07288?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"실수로 담뱃불 안 꺼서\" 서대문 빌라 화재 심정지 20대 여성 끝내 사망",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8265532_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06507?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"훈육 목적이었다\"…몰래 TV 본 아들 때리고 학대한 친모 실형",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271801_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07520?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "장동혁, 조희대 탄핵 규탄 15㎞ 도보행진…\"이재명 내려올 때까지 싸울 것\"(종합)",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271760_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08584?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"내년, 역사상 가장 더워…곳곳 재앙 덮칠 것\"",
-    "company": "YTN",
-    "image": "https://news.nateimg.co.kr/orgImg/yn/2026/12/19/202612190436014195_t.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01110?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"AI 딸깍 했더니 1100만원 굳었다\"…獨 크리스마스 마켓에서 생긴 일",
-    "company": "아시아경제",
-    "image": "https://news.nateimg.co.kr/orgImg/ae/2026/12/18/ae_1797579066057_443096_0.png",
-    "newsURL": "https://m.news.nate.com/view/20261218n23453?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "6층 규모 대전 숙박시설 불…소방 \"1명 심정지·5명 중상\"(종합)",
-    "company": "연합뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/yt/2026/12/19/PCM20261219000004990_P2.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05458?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "덥수룩한 '진짜 수염' 기르던 36세女…20년 만에 '면도한 얼굴' 공개, 왜 ",
-    "company": "서울신문",
-    "image": "https://news.nateimg.co.kr/orgImg/no/2026/12/18/SSC_20261218220058_V.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n29820?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"엎드려 사과하는 일본식 놀이한건데\"…'학폭위' 열린 한국 국제학교, 무슨 일?",
-    "company": "매일경제",
-    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/news-p.v1.20261219.4f5812ab7e37434ea060ffd4aa42afe5_P1.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n06292?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "자카르타 한국국제학교서 학폭…'납작 엎드려 사과' 영상 촬영",
-    "company": "연합뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/yt/2026/12/19/AKR20261219027000104_01_i.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05278?sect=sisa&list=rank&cate=interest"
+    "title": "트럼프에 금빛 골프채, 멜라니아에 비녀…李 부부의 선물 외교",
+    "company": "한국일보",
+    "image": "https://news.nateimg.co.kr/orgImg/hi/2026/12/19/c1b4f2a7-f9d6-418f-b62f-380ec5cca30e.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08063?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "\"학원가가 뭐길래\"…27년 된 아파트도 10억 찍을 판",
@@ -408,22 +348,34 @@
     "newsURL": "https://m.news.nate.com/view/20261219n03652?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "日 홋카이도 인근 해역서 규모 7.2 지진…쓰나미 발생 위험",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/18/8271481_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n29969?sect=sisa&list=rank&cate=interest"
+    "title": "서울 신도림동 오피스텔 상가서 불나 50여 명 대피…50분 만에 꺼져",
+    "company": "SBS",
+    "image": "https://news.nateimg.co.kr/orgImg/sv/2026/12/19/202251686_700.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11084?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "봄·겨울 극성이었는데 '매우 나쁨' 0일…그 많던 미세먼지 어디로 갔을까",
-    "company": "머니투데이",
-    "image": "https://news.nateimg.co.kr/orgImg/mt/2026/12/19/2026121816282746753_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02509?sect=sisa&list=rank&cate=interest"
+    "title": "은행 달력만 탐나나요?…'개미' 취향 저격한 삼성운용 ETF 달력",
+    "company": "쿠키뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/ck/2026/12/19/kuk20261217000079.950x.8.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n01539?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "李, 한은 세종 이전 반발에 \"누구도 지방 이전 원치 않아…협조해야\"",
-    "company": "조선일보",
-    "image": "https://news.nateimg.co.kr/orgImg/ch/2026/12/19/ch_1797639184855_82652_0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01355?sect=sisa&list=rank&cate=interest"
+    "title": "4시간 주차했더니 \"33만원입니다\"…'서울 주차비는 양반' 소리 나오는 파리에 무슨 일이",
+    "company": "서울경제",
+    "image": "https://news.nateimg.co.kr/orgImg/se/2026/12/19/news-p.v1.20261218.d108d263b6a24f769190ad6249d28352_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n03132?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "日 홋카이도 규모 7.4 강진…\"더 큰 지진 발생 가능성 커졌다\"",
+    "company": "서울신문",
+    "image": "https://news.nateimg.co.kr/orgImg/no/2026/12/19/SSC_20261219073514_V.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n03263?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "떨어진 배관에 맞아…인천 덕적도 공사장서 60대 노동자 사망",
+    "company": "SBS",
+    "image": "https://news.nateimg.co.kr/orgImg/sv/2026/12/19/202251685_700.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11002?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "광어보다 싸졌다더니 \"마찬가지\"…'방어 횟값' 왜 그대로?",
@@ -432,58 +384,64 @@
     "newsURL": "https://m.news.nate.com/view/20261218n29078?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "홍준표 \"尹, 대통령 놀이하다 망했는데…이재명 똑같은 길 가고 있다\"",
-    "company": "헤럴드경제",
-    "image": "https://news.nateimg.co.kr/orgImg/hr/2026/12/19/news-p.v1.20260720.7125a984bb864eae8c22e654e26e0755_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04141?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "앤트로픽, 상장 한 달 만에 시총 첫 2조달러 돌파…주가 12.78% 급등",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8156192_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03034?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"죽 대신 리조또 먹는다\"⋯나폴리 맛피아 손잡은 '샤브올데이', 56만명 몰렸다",
+    "title": "주진우 \"트럼프, 내가 공개한 '골프영상' 본 듯⋯뿌듯\"",
     "company": "아이뉴스24",
-    "image": "https://news.nateimg.co.kr/orgImg/in/2026/12/19/9923e65fbf428c.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07464?sect=sisa&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/in/2026/12/19/0407444ec64172.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07690?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "출구 막은 듯, 현관문 앞 위태롭게 쌓인 생수·택배…여성 새벽 '불안'",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8270833_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01189?sect=sisa&list=rank&cate=interest"
+    "title": "\"치킨 먹을 때마다 보이던 건데\"…쓰레기인 줄 알았던 튀김 부스러기 '반전'",
+    "company": "서울경제",
+    "image": "https://news.nateimg.co.kr/orgImg/se/2026/12/19/news-p.v1.20261218.28a62b4812a44a1e8f87abdfe7f0d239_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n08220?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "4대 과기원도 대법원장 탄핵 시국선언 확산…광주과기원 동참",
-    "company": "연합뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/yt/2026/12/19/PCM20261219000007990_P2.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06883?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "핵잠 물었더니 \"한국 사랑, 때 되면 말할 것\"…트럼프 '동문서답'",
-    "company": "머니투데이",
-    "image": "https://news.nateimg.co.kr/orgImg/mt/2026/12/19/mt_1797637268421_48826_0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03406?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"간식으로 매수\", \"고무신 선거\"…고려대 학생총회 비아냥 댄 민주당",
-    "company": "파이낸셜뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/fn/2026/12/19/202612191201222419_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06800?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "함께 웃던 '팀 한동훈'…한 명은 당대표, 세 명은 당과 법정싸움",
+    "title": "중학교 흉기 난동 김건학, 사이코패스 기준 미달…\"폭력성 높고 관계성 범죄\"",
     "company": "세계일보",
-    "image": "https://news.nateimg.co.kr/orgImg/sg/2026/12/19/20261218509512.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05137?sect=sisa&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/sg/2026/12/19/20261219505863.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09016?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "\"은퇴 후 월 500만원? 연금 4개 합쳐라\"…연금박사의 평생 월급 만드는 법 ",
-    "company": "세계일보",
-    "image": "https://news.nateimg.co.kr/orgImg/sg/2026/12/19/20261216510234.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01292?sect=sisa&list=rank&cate=interest"
+    "title": "윤봉길 의사가 살인범? 日암장지 낙서에…보훈부 \"경위 파악\"",
+    "company": "한국일보",
+    "image": "https://news.nateimg.co.kr/orgImg/hi/2026/12/19/3d9e4ddd-6351-4711-81c6-d0b174e37c6d.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n10923?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "삼전닉스 지금 사야 하나…과거 폭락장서 평균 수익률 101% 나온 업종은[주末머니]",
+    "company": "아시아경제",
+    "image": "https://news.nateimg.co.kr/orgImg/ae/2026/12/19/ae_1797638824967_139515_0.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n03065?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "李, 한은 세종 이전 반발에 \"누구도 지방 이전 원치 않아…협조해야\"",
+    "company": "조선일보",
+    "image": "https://news.nateimg.co.kr/orgImg/ch/2026/12/19/ch_1797639184855_82652_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n01355?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"이건 공짜잖아요\" 휴대폰까지 내려놓고 푹 빠졌다…요즘 Z세대의 스트레스 해소법 ",
+    "company": "아시아경제",
+    "image": "https://news.nateimg.co.kr/orgImg/ae/2026/12/19/ae_1797649564224_136007_0.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n03202?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"한국인들은 미쳤다\" 밥에 비벼 김에 싸 먹더니…美서 대박 난 한국 밥반찬",
+    "company": "아시아경제",
+    "image": "https://news.nateimg.co.kr/orgImg/ae/2026/12/19/ae_1797672365126_367234_0.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n03942?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"올겨울 장사 망했네\"…망연자실 스키장, 1월에 오픈한다고?",
+    "company": "매일경제",
+    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/19/news-p.v1.20261219.39334fb56e7e4df584bacf51a58fc6d3_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05627?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "서학개미, 이달만 3조원 '폭풍매수'…'속슬' 대신 눈 돌린 종목은",
+    "company": "한국경제TV",
+    "image": "https://news.nateimg.co.kr/orgImg/ht/2026/12/19/A202612190011_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07250?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "\"매출 10% 줄 때마다 직원 1명 해고\"…녹십자MS, 퇴사 조건 육휴 허용도",
@@ -492,70 +450,16 @@
     "newsURL": "https://m.news.nate.com/view/20261219n00667?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "성인 고수들 줄줄이 꺾었다…택견판 뒤흔든 18세 여고생 ",
-    "company": "중앙일보",
-    "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/21fc3c72-6bcf-4611-9222-16b3b0a97d5d.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02625?sect=sisa&list=rank&cate=interest"
+    "title": "\"100만원 준다고 민주당 찍겠나\"…조국 \"돈 받고 욕한다\"",
+    "company": "한국경제TV",
+    "image": "https://news.nateimg.co.kr/orgImg/ht/2026/12/19/A202612190054_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11078?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "김밥 3줄 주문하며 \"한 줄은 기사님께\"…훈훈한 선행에 '감동'",
-    "company": "뉴시스",
-    "image": "https://news.nateimg.co.kr/orgImg/ns/2026/12/19/NISI20261218_0002323631_web.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06248?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"그 이름 우리가 먼저 썼다\"…'한 글자'가 부른 7년 싸움",
-    "company": "중앙일보",
-    "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/6e15296a-7088-4104-aaf8-f5a247ccbfd8.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01619?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "운전기사 뽑는다더니 총알받이였다…AI 뒤에 숨은 러 '검은 광고'",
-    "company": "중앙일보",
-    "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/3f16dc95-d37f-4830-813b-23587bbb5cac.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01612?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "6억대 김포 아파트가 41억원에 낙찰…'0' 하나 실수한 대가는",
-    "company": "조선비즈",
-    "image": "https://news.nateimg.co.kr/orgImg/cz/2026/12/18/cz_1797595564779_286878_0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n29265?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "한준호, 취임 후 SNS 정리…인스타·페북도 비공개",
-    "company": "뉴시스",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n07818?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"IQ 54 청년인데, 1년 넘게 현역 복무했다\"…병무청 '황당' 전산 실수",
-    "company": "매일경제",
-    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/18/news-p.v1.20261212.c37e90592b1d45f8b15af54743df22cd_P1.jpeg",
-    "newsURL": "https://m.news.nate.com/view/20261218n30100?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"테라노스 사기 아녔다\" 엘리자베스 홈스, 유죄판결 취소 신청",
-    "company": "연합뉴스",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n02362?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"1700만㎞ 밖에서 잡힌 바다 윤슬\"…NASA, '제2의 지구' 찾는 단서 포착",
-    "company": "뉴시스",
-    "image": "https://news.nateimg.co.kr/orgImg/ns/2026/12/19/NISI20261217_0002322787_web.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03598?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "전세사기 피해자 몰래 소송 벌인 변호사 사무실…도장도 서명도 '가짜' / 풀버전",
-    "company": "JTBC",
-    "image": "https://news.nateimg.co.kr/orgImg/jt/2026/12/18/20261218210429127001.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n29263?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "\"두 달에 한 번만 외출\" 아들 10년 가까이 학대한 친모, 2심도 실형",
-    "company": "이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/ed/2026/12/19/PS26121901002316500242951.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05236?sect=sisa&list=rank&cate=interest"
+    "title": "\"매출 366% 폭증했는데 장중 11% 폭락\"…삼전·하이닉스 개미들에 날아온 무서운 경고 ",
+    "company": "파이낸셜뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/fn/2026/12/19/202612180929043785_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10197?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "겨울 외출 뒤 손 위생, 비누로 씻을 때와 손 소독제를 쓸 때",
@@ -564,22 +468,58 @@
     "newsURL": "https://m.news.nate.com/view/20261219n04098?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "중국서 11년 만에 메르스 확진자 발생…1명 사망·3명 감염",
-    "company": "MBN",
-    "image": "https://news.nateimg.co.kr/orgImg/nt/2026/12/19/17976422886b25d8301877a.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n05067?sect=sisa&list=rank&cate=interest"
-},
-{
-    "title": "한준호, 페이스북 비공개 전환…블로그?유튜브 채널도 폐쇄",
+    "title": "방 문 깨더니…산후조리원 침임해 산모들 추행한 男, 충격 행각",
     "company": "중앙일보",
-    "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/ba2aa6af-0fc0-4bfe-b17f-c5a1dc4ab768.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07952?sect=sisa&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/ea547b85-4121-4506-9b64-3870b97f717d.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00579?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "33억 찍던 올파포 국평, 23억원에 급매…서울 집값 하락장 접어드나",
-    "company": "아시아경제",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n02513?sect=sisa&list=rank&cate=interest"
+    "title": "\"내년, 역사상 가장 더워…곳곳 재앙 덮칠 것\"",
+    "company": "YTN",
+    "image": "https://news.nateimg.co.kr/orgImg/yn/2026/12/19/202612190436014195_t.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n01110?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "덥수룩한 '진짜 수염' 기르던 36세女…20년 만에 '면도한 얼굴' 공개, 왜 ",
+    "company": "서울신문",
+    "image": "https://news.nateimg.co.kr/orgImg/no/2026/12/18/SSC_20261218220058_V.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261218n29820?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "다자녀 혜택 확 늘었네…'13월의 월급' 더 많이 챙기려면?",
+    "company": "머니투데이",
+    "image": "https://news.nateimg.co.kr/orgImg/mt/2026/12/19/mt_1797637505219_603060_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n03588?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "박주미·한가인이 아시아나에 작별 인사를 건넨 이유 [김소연의 얼굴전략]",
+    "company": "한국경제",
+    "image": "https://news.nateimg.co.kr/orgImg/hk/2026/12/19/01.46787872.1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07262?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "봄·겨울 극성이었는데 '매우 나쁨' 0일…그 많던 미세먼지 어디로 갔을까",
+    "company": "머니투데이",
+    "image": "https://news.nateimg.co.kr/orgImg/mt/2026/12/19/2026121816282746753_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02509?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "美 한국계 교사도 총격 사망…아시아계 분노 확산",
+    "company": "한국일보",
+    "image": "https://news.nateimg.co.kr/orgImg/hi/2026/12/19/cb3d2b0d-c6db-4db2-bbc0-d591a257b0ba.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07588?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"불빛 보여요\"…선자령서 130m 추락한 50대, 10시간 만에 구조",
+    "company": "파이낸셜뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/fn/2026/12/19/202612190848544992_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06634?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"뭘 저딴 걸\" 손가락질 받던 임하룡 5억에 산 신사동 집, 130억 빌딩으로",
+    "company": "뉴스1",
+    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271642_high.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05228?sect=sisa&list=rank&cate=interest"
 },
 {
     "title": "이 대통령, 한국은행 반발에 \"공공기관 이전, 백년지대계 위해 불가피\"",
@@ -588,28 +528,82 @@
     "newsURL": "https://m.news.nate.com/view/20261219n04613?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "한준호 행정안전부 장관 후보자 보좌진 채용 전 '1500만원 가족 후원' 보도 관련",
+    "title": "김밥 3줄 주문하며 \"한 줄은 기사님께\"…훈훈한 선행에 '감동'",
+    "company": "뉴시스",
+    "image": "https://news.nateimg.co.kr/orgImg/ns/2026/12/19/NISI20261218_0002323631_web.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06248?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "33억 찍던 올파포 국평, 23억원에 급매…서울 집값 하락장 접어드나",
+    "company": "아시아경제",
+    "image": "https://news.nateimg.co.kr/orgImg/ae/2026/12/19/ae_1797631207223_910394_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02513?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"아픈 거 맞아?\" 직원 미행까지…병가 냈더니 탐정 붙인 회사 [김대영의 노무스쿨]",
+    "company": "한국경제",
+    "image": "https://news.nateimg.co.kr/orgImg/hk/2026/12/19/01.46788909.1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n10444?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "'성북 10대 살인범' 아들, 1980만원 시계 절도…징역 1년 구형",
+    "company": "중앙일보",
+    "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/19/34dff146-2e0a-4c39-8c08-894dc1cec553.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00363?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "\"IQ 54 청년인데, 1년 넘게 현역 복무했다\"…병무청 '황당' 전산 실수",
+    "company": "매일경제",
+    "image": "https://news.nateimg.co.kr/orgImg/mk/2026/12/18/news-p.v1.20261212.c37e90592b1d45f8b15af54743df22cd_P1.jpeg",
+    "newsURL": "https://m.news.nate.com/view/20261218n30100?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "삼전닉스 호황 2년 뒤 끝난다? \"기우\"라더니…16만전자 버틴 개미 '솔깃'할 전망 ",
+    "company": "한국경제TV",
+    "image": "https://news.nateimg.co.kr/orgImg/ht/2026/12/19/A202612180079_1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n00407?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "전세사기 피해자 몰래 소송 벌인 변호사 사무실…도장도 서명도 '가짜' / 풀버전",
     "company": "JTBC",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n00003?sect=sisa&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/jt/2026/12/18/20261218210429127001.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261218n29263?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "서대문구 빌라 '담뱃불 화재'로 20대 여성 사망…흡연자 구속",
-    "company": "이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/ed/2026/12/19/PS26121901002319300243231.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05612?sect=sisa&list=rank&cate=interest"
+    "title": "[종목+] 인텔리안테크, 美 위성 안테나 초도 물량 연내 공급 완료",
+    "company": "뉴스핌",
+    "image": "https://news.nateimg.co.kr/orgImg/ni/2026/12/19/2308010935368610.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02572?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "'前치어리더' 강지은♥'야구선수' 정동윤, 깜짝 열애…커플 사진 공개했다",
-    "company": "스포츠서울",
-    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/19/news-p.v1.20261219.2ecfd73527c04c9da50a1b9acf8948f0_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05615?sect=spo&list=rank&cate=interest"
+    "title": "인구 543명 텍사스 시골마을 \"30조 발전소 들어온다\" 들썩",
+    "company": "조선일보",
+    "image": "https://news.nateimg.co.kr/orgImg/ch/2026/12/19/ch_1797675005624_312608_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00342?sect=sisa&list=rank&cate=interest"
 },
 {
-    "title": "'2부 강등 위기' 맨체스터 유나이티드 깜짝 '공식발표'! 구단 역사상 첫 여성 코치 합류…'부상 방지 전문가'",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001113100085541.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08131?sect=spo&list=rank&cate=interest"
+    "title": "\"은퇴 후 월 500만원? 연금 4개 합쳐라\"…연금박사의 평생 월급 만드는 법 ",
+    "company": "세계일보",
+    "image": "https://news.nateimg.co.kr/orgImg/sg/2026/12/19/20261216510234.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n01292?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "대책 없는 지역균형 청구서에…한전 노조 \"정부 지갑이냐\"",
+    "company": "조선일보",
+    "image": "https://news.nateimg.co.kr/orgImg/ch/2026/12/19/ch_1797640089561_697102_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00311?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "주취신고로 '쓰레기집' 초등생 발견…\"母처벌하면 아이 상처\" 경찰은 '가정 살리기' 택했다",
+    "company": "헤럴드경제",
+    "image": "https://news.nateimg.co.kr/orgImg/hr/2026/12/19/news-p.v1.20261219.736ee15560d54918a9deae6be16a698f_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05617?sect=sisa&list=rank&cate=interest"
+},
+{
+    "title": "'초대형 이변' 女 쇼트트랙 차세대 에이스 김길리, 국내 대회 1000m 준결승 탈락…최민정은 3위",
+    "company": "스포탈코리아",
+    "image": "https://news.nateimg.co.kr/orgImg/sk/2026/12/19/2025052909553798776_2927779_635.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09984?sect=spo&list=rank&cate=interest"
 },
 {
     "title": "야구선수♥전 치어리더 커플 탄생했다…정동윤♥강지은, 공개 연애 시작",
@@ -618,52 +612,34 @@
     "newsURL": "https://m.news.nate.com/view/20261219n07678?sect=spo&list=rank&cate=interest"
 },
 {
+    "title": "'前치어리더' 강지은♥'야구선수' 정동윤, 깜짝 열애…커플 사진 공개했다",
+    "company": "스포츠서울",
+    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/19/news-p.v1.20261219.2ecfd73527c04c9da50a1b9acf8948f0_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05615?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "한국인 최초 NBA 심판인데, 쏟아진 조롱…선수들 몸싸움 말리다 봉변→美 팬들 \"르브론보다 더 심하게 플라핑\"",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797665629097809.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09916?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "드디어 김호령의 시간 오나? 키움과 직접 대면했다 \"만난 것 맞다, 직접 이야기 들어보고 싶었다\"",
+    "company": "스포티비뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025877_2055596_353.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08890?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'2부 강등 위기' 맨체스터 유나이티드 깜짝 '공식발표'! 구단 역사상 첫 여성 코치 합류…'부상 방지 전문가'",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001113100085541.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08131?sect=spo&list=rank&cate=interest"
+},
+{
     "title": "이승엽 성수동 빌딩, 16년 만에 1100억 '역대급 홈런'",
     "company": "뉴시스",
     "image": "https://news.nateimg.co.kr/orgImg/ns/2026/12/19/NISI20261217_0002322440_web.jpg",
     "newsURL": "https://m.news.nate.com/view/20261219n00716?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "한화 제안 거절! 또 의리 지켰더니 56억+44억 대박 터졌다…'22년' 종신 베어스맨의 진심 \"남은 인생 갈아넣어 우승하겠다\"",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612190714774035_6b25b390e53e7.jpeg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03798?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "[SPO 현장] 동탄·광교서 집부터 구하는 모레노…'북한 때문에 美 재택 근무' 클린스만 악몽 지우고 시작 \"내 헌신이 부족해 결과 못 내는 일 없도록\"",
-    "company": "스포티비뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025829_2055468_235.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01946?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'홍창기 응원가'도 KIA로 가져간다고, LG 팬들이 찬성할까…원작자 답하다 \"팬들 생각이 중요하다\"",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612182030771703_6b254d3687b44.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01734?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "강민호 마침내 은퇴 고민 털어놨다…\"계약 연장해야 할지 고민, 삼성의 미래도 생각해야 한다\"",
-    "company": "스포티비뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025841_2055493_9295.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02256?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'한국에서 대체 어떤 선수가 온 거야?' 148억 투자한 레인저스 대박 났다! 김민수 향한 극찬 폭발 \"영국 축구 뒤흔들 것\"",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191134777345_6b25ede2e942e.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08501?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "볼넷·볼넷·볼넷·볼넷→0이닝 4실점 '충격 강판'…KS 12회 세이브→우승 5일 만에 호주 파견갔는데, '4이닝 10BB' 제구 어쩌나",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797654400461973.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07919?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'한국 떠나 중국 귀화하더니' 올림픽 노메달 임효준, 빙판 떠나 뭐 하나 봤더니…명품 시계 광고에 패션 잡지 표지까지 접수",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191006779617_6b25dae48056d.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07526?sect=spo&list=rank&cate=interest"
 },
 {
     "title": "\"쏘니가 약속 안 지켰다\" 귀여운 푸념에도 끝내 한식당 데이트는 좌절…요시다 마야, 미국 떠나 J리그 복귀, 고향 팀 나가사키행",
@@ -672,16 +648,22 @@
     "newsURL": "https://m.news.nate.com/view/20261219n08370?sect=spo&list=rank&cate=interest"
 },
 {
+    "title": "'한국에서 대체 어떤 선수가 온 거야?' 148억 투자한 레인저스 대박 났다! 김민수 향한 극찬 폭발 \"영국 축구 뒤흔들 것\"",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191134777345_6b25ede2e942e.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08501?sect=spo&list=rank&cate=interest"
+},
+{
     "title": "'16위→9위→2위' 이제 막 꽃피웠는데…30세 女 보디빌딩 챔피언 충격 사망, \"그가 떠난 빈자리만 남았다\" 7년 지기 절친 추모",
     "company": "OSEN",
     "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612181739777085_6b24f934712c5.jpeg",
     "newsURL": "https://m.news.nate.com/view/20261219n00095?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "'한국 떠나 중국 귀화' 린샤오쥔 충격 근황! 올림픽 노메달→패션계서 맹활약…현역 은퇴 위기? \"30세, 잦은 부상, 쉽지 않아\"",
-    "company": "스포탈코리아",
-    "image": "https://news.nateimg.co.kr/orgImg/sk/2026/12/19/2025052909553797988_2926426_5244.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00154?sect=spo&list=rank&cate=interest"
+    "title": "네이버 아레나 종합격투기대회 ZFN 05 시합 결과 (제9경기 종료)",
+    "company": "MK스포츠",
+    "image": "https://news.nateimg.co.kr/orgImg/aa/2026/12/19/news-p.v1.20261219.127e00d9c884436bad60f11df037c416_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n08810?sect=spo&list=rank&cate=interest"
 },
 {
     "title": "치어리더 김나희, 비타민 같은 미모",
@@ -690,148 +672,22 @@
     "newsURL": "https://m.news.nate.com/view/20261218n28951?sect=spo&list=rank&cate=interest"
 },
 {
+    "title": "[SPO 현장] 동탄·광교서 집부터 구하는 모레노…'북한 때문에 美 재택 근무' 클린스만 악몽 지우고 시작 \"내 헌신이 부족해 결과 못 내는 일 없도록\"",
+    "company": "스포티비뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025829_2055468_235.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n01946?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "한화 제안 거절! 또 의리 지켰더니 56억+44억 대박 터졌다…'22년' 종신 베어스맨의 진심 \"남은 인생 갈아넣어 우승하겠다\"",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612190714774035_6b25b390e53e7.jpeg",
+    "newsURL": "https://m.news.nate.com/view/20261219n03798?sect=spo&list=rank&cate=interest"
+},
+{
     "title": "유세빈 치어리더 '예쁨 가득'[엑's HD포토]",
     "company": "엑스포츠뉴스",
     "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797593976185706.jpg",
     "newsURL": "https://m.news.nate.com/view/20261219n02855?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'미쳤다' 韓 축구 최초의 초대형 공식발표!…박지성, 메시 이어 아구에로+부폰과 '원팀 확정'→\"JS PARK 입국\" 아르헨 들썩",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797615761199328.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00689?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "천소윤 치어리더 '천사가 여기있네'[엑's HD포토]",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797639781303162.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04564?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'최지훈 76억-정수빈 44억' 김호령은 50억대? '34세 C등급 중견수' KIA가 지켜낼까",
-    "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121909265192124_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06480?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"서른여섯 살이든, 열여섯 살이든\"…韓 선수 1,700명 분석했던 모레노의 '눈', 송민규·조현택부터 김민수·양현준·엄지성 등 새로운 한국 축구 샛별 등장할까",
-    "company": "베스트일레븐",
-    "image": "https://news.nateimg.co.kr/orgImg/be/2026/12/19/315036_247469_5549.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08536?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'충격의' 전주 새 야구장! \"돈 없어\" 공정률 65%에서 6개월 공사 중단…이러다 흉물 되나?",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797608494205406.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00468?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "유세빈 치어리더 '시원한 복장'[엑's HD포토]",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/18/1797581636149994.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n24909?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "동료들엔 600만원 시계, 아내 생일엔 16만원 운동화…'1조 부자' 오타니의 소박한(?) 소비습관",
-    "company": "스포츠서울",
-    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/18/news-p.v1.20261218.3b08a46e9ab4433badd37e700c7cd5f7_P1.png",
-    "newsURL": "https://m.news.nate.com/view/20261218n29850?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'이적료 450억' 김민재, EPL 빅클럽들이 콕 집었다…'무려' 아스널·맨유·토트넘 영입전",
-    "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121911314083498_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07173?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"여러 감정이 교차한다\" 전격 은퇴 선언, ML 403G 출전 베테랑, 끝내 600안타 못채우고 선수 생활 마무리",
-    "company": "스포탈코리아",
-    "image": "https://news.nateimg.co.kr/orgImg/sk/2026/12/19/2025052909553797955_2926358_2311.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n04534?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "닷새 만에 직장인 1년 연봉 버는 야구스타…합리적 투자인가, 기형적 돈 잔치인가 [프로야구 몸값 300억 시대]",
-    "company": "한국일보",
-    "image": "https://news.nateimg.co.kr/orgImg/hi/2026/12/19/d197c7ca-6864-4044-98d5-06cf86b9ce90.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00965?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "그가 떠나자 롯데도 추락했다…2025년 KBO 10승 투수, MLB 복귀 '3수' 나선다→마이애미와 마이너 계약 체결",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797642058106913.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05106?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"오타니에게 말 거는 사람 거의 없어\"…베츠가 전한 슈퍼스타의 외로움, \"나는 여기 있다\"",
-    "company": "MHN스포츠",
-    "image": "https://news.nateimg.co.kr/orgImg/hs/2026/12/18/a9c92c74-d77a-4f38-9dab-994adca8db64.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n24419?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"죽을 뻔했다\"→'세계 최고의 섹시 육상 스타', 대체 무슨 일?…독일 슈미트 체력 검사 끝나자 '털썩'",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797606533757235.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00410?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "정철원→고종욱→함덕주→김호령으로 화룡점정 찍나, 키움의 관심도 어느정도? 확실한 건 \"지켜보고 있다\"",
-    "company": "스포티비뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025763_2055298_2289.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00145?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "야구선수·치어리더 커플 탄생…'1차 지명 출신' SSG 정동윤, 강지은과 열애",
-    "company": "일간스포츠",
-    "image": "https://news.nateimg.co.kr/orgImg/is/2026/12/19/isp20261219000017.1280x.0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06214?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'안세영 내가 떨어트렸어!' 日 아이돌 미야자키, 안경 착용 매력 폭발!…\"신선하다\", \"똑똑한 대학생 같아\"→인터뷰선 \"상위랭커와 승부 만족\"",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797619930449542.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00935?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'와' 홍창기급 출루머신! 현역 빅리거가 한국행이라니…NC 타선 구세주 등장! 직장폐쇄의 행운인가",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191108776306_6b25e93d5d2cd.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06736?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"몸이 이상해졌다\" 방송 중 깜깜해진 눈앞…황재균, 20㎏ 뺐다가 '이 증상' 덮쳤다 ",
-    "company": "서울신문",
-    "image": "https://news.nateimg.co.kr/orgImg/no/2026/12/18/SSC_20261218155639_V.png",
-    "newsURL": "https://m.news.nate.com/view/20261218n22351?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "파격! \"역대급으로 아름답다, 선수 아닌 모델 같아\" 등 훤히 드러낸 드레스에 팬들 열광…데뷔 2년 만 신인상 거머쥐었다",
-    "company": "스포티비뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025838_2055491_3212.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n00705?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "SSG 401억→삼성 209억→KIA 125억! 'FA 1000억' 시대 눈앞인데…LG·NC·롯데 아직 한 푼도 안 썼다",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797609619339814.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00401?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "유세빈 치어리더 '심쿵 아이컨택'[엑's HD포토]",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797593977387684.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02873?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'도대체 왜' 호날두 이해 못할 인성 논란, 갑자기 \"작고 뚱뚱해\" 직원 비하 딱 걸렸다…\"공개 사과하라\"",
-    "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121908291769589_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04637?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "유세빈 치어리더 'S라인이 제대로'[엑's HD포토]",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797593977000627.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02870?sect=spo&list=rank&cate=interest"
 },
 {
     "title": "'돈만 보고 간' 사우디 생활, 4개월 만에 악몽으로 변했다…1000억 공격수, 중동 군사적 문제로 잉글랜드 복귀 검토 중",
@@ -840,34 +696,214 @@
     "newsURL": "https://m.news.nate.com/view/20261219n08071?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "\"제발 우리 강등당하자\" 맨유 현지팬들 입에서 나온 충격 발언…'19위 추락' 맨유, 52년 만에 강등 위기→구단주 퇴진이 먼저다",
+    "title": "'최종 단계라더니' 두산 외인 계약 무슨 문제라도, 왜 오피셜 안 뜰까→\"비벤스-록클리어 계약 유력, 막바지 협상\"",
     "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/18/202612181722770182_6b24f36fa567a.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n26995?sect=spo&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191559775138_6b263229040cf.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10914?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "KIA, 왜 '유격수 수비이닝 1위' 유망주 내보냈나…내년 주전 유격수는 김도영이니까",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612190339772947_6b257ebfb6608.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02806?sect=spo&list=rank&cate=interest"
+    "title": "볼넷·볼넷·볼넷·볼넷→0이닝 4실점 '충격 강판'…KS 12회 세이브→우승 5일 만에 호주 파견갔는데, '4이닝 10BB' 제구 어쩌나",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797654400461973.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07919?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "삼성, 마타 공식 발표 왜 오래 걸렸나→매닝 사태 재현 막는다…이종열 단장 \"(몸 상태) 생각보다 괜찮아, 관리가 관건\"",
-    "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121816295079773_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06422?sect=spo&list=rank&cate=interest"
+    "title": "최형우가 강조한 건 '서운함'이 아닌 '조금'이었다…그러나 최형우는 \"그냥 두는 게 좋을 것 같다\"고 했다",
+    "company": "MHN스포츠",
+    "image": "https://news.nateimg.co.kr/orgImg/hs/2026/12/19/1afc7fa4-f719-4845-a98e-22f0a1170954.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10709?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "'국가대표 센터백 위기!' 2002년생인데 몸값 14억 증발이라니…이한범, 韓 몸값 9위 유지에도 가치 하락→브뤼헤 벤치 신세 여파",
+    "title": "흥국생명에 도대체 무슨 일이 있었던 건가…충격 대역전승, 한국도로공사 죽다 살아났다",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001129800086971.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10705?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'미쳤다' 韓 축구 최초의 초대형 공식발표!…박지성, 메시 이어 아구에로+부폰과 '원팀 확정'→\"JS PARK 입국\" 아르헨 들썩",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797615761199328.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00689?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "유세빈 치어리더 'S라인이 제대로'[엑's HD포토]",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797593977000627.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02870?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "천소윤 치어리더 '천사가 여기있네'[엑's HD포토]",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797639781303162.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04564?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'도대체 왜' 호날두 이해 못할 인성 논란, 갑자기 \"작고 뚱뚱해\" 직원 비하 딱 걸렸다…\"공개 사과하라\"",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121908291769589_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04637?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "닷새 만에 직장인 1년 연봉 버는 야구스타…합리적 투자인가, 기형적 돈 잔치인가 [프로야구 몸값 300억 시대]",
+    "company": "한국일보",
+    "image": "https://news.nateimg.co.kr/orgImg/hi/2026/12/19/d197c7ca-6864-4044-98d5-06cf86b9ce90.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00965?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "호날두가 1000호골에 집착하는 이유가 메시 때문? \"자신이 역대 최고라고 말할 수 있는 유일한 방법\"",
     "company": "인터풋볼",
-    "image": "https://news.nateimg.co.kr/orgImg/fb/2026/12/19/701012_837257_3945.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01478?sect=spo&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/fb/2026/12/19/701038_837334_835.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09755?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "최형우, 15년 만에 밝힌 이대호와의 신경전…\"홈런 치면 째려보고 견제했다\"",
-    "company": "스포츠서울",
-    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/18/news-p.v1.20261218.16a286a3415e4141b23b1cb935435d61_P1.png",
-    "newsURL": "https://m.news.nate.com/view/20261218n28675?sect=spo&list=rank&cate=interest"
+    "title": "정철원→고종욱→함덕주→김호령으로 화룡점정 찍나, 키움의 관심도 어느정도? 확실한 건 \"지켜보고 있다\"",
+    "company": "스포티비뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025763_2055298_2289.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00145?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'최지훈 76억-정수빈 44억' 김호령은 50억대? '34세 C등급 중견수' KIA가 지켜낼까",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121909265192124_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06480?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'한국 떠나 중국 귀화' 린샤오쥔 충격 근황! 올림픽 노메달→패션계서 맹활약…현역 은퇴 위기? \"30세, 잦은 부상, 쉽지 않아\"",
+    "company": "스포탈코리아",
+    "image": "https://news.nateimg.co.kr/orgImg/sk/2026/12/19/2025052909553797988_2926426_5244.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00154?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'충격의' 전주 새 야구장! \"돈 없어\" 공정률 65%에서 6개월 공사 중단…이러다 흉물 되나?",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797608494205406.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00468?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "파격! \"역대급으로 아름답다, 선수 아닌 모델 같아\" 등 훤히 드러낸 드레스에 팬들 열광…데뷔 2년 만 신인상 거머쥐었다",
+    "company": "스포티비뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025838_2055491_3212.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n00705?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "\"이강인, 그리즈만 축구화나 닦을 수준\" 선 넘은 스페인의 모욕…그런데 마냥 흘려들을 수만은 없는 이유",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612181923774681_6b250df792f19.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00708?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "유세빈 치어리더 '심쿵 아이컨택'[엑's HD포토]",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797593977387684.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02873?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "유세빈 치어리더 '군살 없는 몸매'[엑's HD포토]",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797593977074240.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02869?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "강민호 마침내 은퇴 고민 털어놨다…\"계약 연장해야 할지 고민, 삼성의 미래도 생각해야 한다\"",
+    "company": "스포티비뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025841_2055493_9295.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02256?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'한국 떠나 중국 귀화하더니' 올림픽 노메달 임효준, 빙판 떠나 뭐 하나 봤더니…명품 시계 광고에 패션 잡지 표지까지 접수",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191006779617_6b25dae48056d.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07526?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'이젠 월드컵 보려면 넷플릭스 결제해라' 무려 6조 원에 월드컵 집어삼킨 OTT 공룡…美 정치권까지 '발칵' 뒤집혔다",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191137773123_6b25f8df26786.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08919?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'홍창기 응원가'도 KIA로 가져간다고, LG 팬들이 찬성할까…원작자 답하다 \"팬들 생각이 중요하다\"",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612182030771703_6b254d3687b44.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n01734?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "\"기상천외했던 사건, CHOO 역사의 중심에 있었다\"…갈매기떼 대소동! 17년 전 끝내기 안타 소환",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191357774144_6b26100fa3e74.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10272?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "UFC 13위 \"황인수 한국 미들급 넘버원\"",
+    "company": "MK스포츠",
+    "image": "https://news.nateimg.co.kr/orgImg/aa/2026/12/19/news-p.v1.20261219.17217c8d456c437a9b79ece2b695de0d_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n04924?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "천소윤 치어리더 '쇄골미인'[엑's HD포토]",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797639781833587.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04568?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "\"(1년 뒤 FA)골치 아플 필요 없죠, 챙겨 주시면 되니까요\" 나성범이 KIA에 뼈 있는 한마디…120타점 못한 건 반성",
+    "company": "마이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026102920564802015_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05531?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'안세영 내가 떨어트렸어!' 日 아이돌 미야자키, 안경 착용 매력 폭발!…\"신선하다\", \"똑똑한 대학생 같아\"→인터뷰선 \"상위랭커와 승부 만족\"",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797619930449542.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00935?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'벨기에 황금 세대 이끌고 무관→포르투갈 황금 세대와 우승 1회' 사령탑, 쏘니 스승 뒤 잇는다…미국 대표팀 감독 선임 임박",
+    "company": "마이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121914255507472_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11187?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'이적료 450억' 김민재, EPL 빅클럽들이 콕 집었다…'무려' 아스널·맨유·토트넘 영입전",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121911314083498_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07173?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "\"멋있으면서도 귀엽다\" 日 열도 사로잡은 31세 미녀 테니스 선수…청순미 발산하더니 이번엔 탄탄한 건강미→매니지먼트 계약까지 체결 \"새로운 길을 개척하고 있는 셈\" 호평",
+    "company": "스포티비뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025785_2055356_1654.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n00037?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "SSG 401억→삼성 209억→KIA 125억! 'FA 1000억' 시대 눈앞인데…LG·NC·롯데 아직 한 푼도 안 썼다",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797609619339814.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00401?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "그가 떠나자 롯데도 추락했다…2025년 KBO 10승 투수, MLB 복귀 '3수' 나선다→마이애미와 마이너 계약 체결",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797642058106913.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05106?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "천소윤 치어리더 '무결점 미모'[엑's HD포토]",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797593977891473.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02876?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "이래서 평생 못 펴는 손가락 감수했나, 종신 두산으로 남은 사나이의 진심…\"앞으로도 저는 여전히, 두산 정수빈입니다\"",
+    "company": "마이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121814181681623_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04759?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'22점 맹폭→승부처에서 퇴장' 홍유순 격려한 최윤아 감독 \"아직 어려서…다음엔 끝까지!\" [인천 현장]",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121914300073665_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10875?sect=spo&list=rank&cate=interest"
 },
 {
     "title": "\"맨유는 여전히 전 세계 구단의 90%보다 매력적이야\"…'EPL 19위' 사령탑 포체티노, 겨울 이적시장 자신감→ \"토트넘 땐 18개월간 1파운드도 안 쓰고 UCL 결승전 갔다\"",
@@ -876,10 +912,58 @@
     "newsURL": "https://m.news.nate.com/view/20261219n03387?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "'아이돌 보다 예쁘죠?' 치어리더 김보미, 폭발하는 미모 ",
+    "title": "방황하던 김호령에 대호재! 프랜차이즈 보상값, 정수빈 44억 초대박…이제 시작이 50억?",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001123100086341.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09904?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'서브 폭격' 현대캐피탈 1위 탈환, 최하위 KB손해보험 4연패 수렁[천안 리뷰]",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001119900086001.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09620?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'손흥민·메시 다 비켜!' 무려 트로피만 36개…토마스 뮐러, 독일 선수 역대 최다 우승 기록 또 경신→밴쿠버 이끌고 MLS컵 정상 등극",
+    "company": "인터풋볼",
+    "image": "https://news.nateimg.co.kr/orgImg/fb/2026/12/19/701043_837342_1522.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11282?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "\"김혜성 2027년 사실상 계약 마지막 시즌\" ML 통산 OPS 0.679…트레이드 꿈 깨라? 내년 전망이 어둡다",
     "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/18/2026121616151437580_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n23076?sect=spo&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026032910435177648_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n01562?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "'13억 공중분해' 1년도 안 지났는데, 삼성 이번에도 '리스크' 감수했다…'160km' 우완의 미래, 매닝일까 폰세일까",
+    "company": "스포탈코리아",
+    "image": "https://news.nateimg.co.kr/orgImg/sk/2026/12/19/2025052909553790272_2926525_5010.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06622?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "말 잘하는 모레노, 선수들의 가슴도 뛰게 할 수 있나 [박순규의 창]",
+    "company": "더팩트",
+    "image": "https://news.nateimg.co.kr/orgImg/ss/2026/12/19/20269816179759662300.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00085?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "\"도영이는 팬 덕분에 살어야\" 슈퍼스타 돼도 여전한 김도영, 모교 기부 이어 광주 보육시설 어린이들 챙겼다",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/tn_1797645965436_480460_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05821?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "4년 100억+보상금 10.4억+1R 내야수까지, FA 정산은 끝났다…활시위 떠난 출루머신, 우승과녁에 꽂혀야 해피엔딩",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191022771267_6b25e50349dd4.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n09722?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "\"여러 감정이 교차한다\" 전격 은퇴 선언, ML 403G 출전 베테랑, 끝내 600안타 못채우고 선수 생활 마무리",
+    "company": "스포탈코리아",
+    "image": "https://news.nateimg.co.kr/orgImg/sk/2026/12/19/2025052909553797955_2926358_2311.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n04534?sect=spo&list=rank&cate=interest"
 },
 {
     "title": "두산 계획 발표! 39살+36살 베테랑에 99억 투자→87홀드 원클럽맨도 무조건 잡는다 \"에이전트 만나 협상 예정\"",
@@ -888,16 +972,46 @@
     "newsURL": "https://m.news.nate.com/view/20261219n05988?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "\"형(Hyungggg)!\" 류현진이 그렇게도 좋을까, '빅리거' 폰세의 여전한 팬심…'제구의 제왕' 촛불끄기 퍼포먼스에 감탄",
-    "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/18/2026121815493630397_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n25509?sect=spo&list=rank&cate=interest"
+    "title": "동료들엔 600만원 시계, 아내 생일엔 16만원 운동화…'1조 부자' 오타니의 소박한(?) 소비습관",
+    "company": "스포츠서울",
+    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/18/news-p.v1.20261218.3b08a46e9ab4433badd37e700c7cd5f7_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261218n29850?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "IOC, 2028 LA 올림픽부터 여성 선수 유전자 검사…세부 지침 공개",
+    "company": "뉴스핌",
+    "image": "https://news.nateimg.co.kr/orgImg/ni/2026/12/19/2612191942216740.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11268?sect=spo&list=rank&cate=interest"
 },
 {
     "title": "\"예쁘고 멋있기까지 하니 최강!\" '삐약이' 신유빈, 파격 변신에 日 열도 들썩…\"모든 사진이 베스트 컷\"",
     "company": "스포탈코리아",
     "image": "https://news.nateimg.co.kr/orgImg/sk/2026/12/19/2025052909553797977_2926404_2837.jpg",
     "newsURL": "https://m.news.nate.com/view/20261219n01363?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "\"건강한 모습으로 야구장에서 만나요\" 107억 토종 에이스, 소아병동 찾아 특별한 연말 선물",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612181047773327_6b2490ce203c6.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00175?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "\"죽을 뻔했다\"→'세계 최고의 섹시 육상 스타', 대체 무슨 일?…독일 슈미트 체력 검사 끝나자 '털썩'",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797606533757235.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00410?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "이제는 말할 수 있다, 최형우 왜 캠프부터 '우승' 확신했나…확실한 비대칭 전력 있었다 \"KIA·왕조 삼성과 비교해도 완벽\"",
+    "company": "마이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026110815574868006_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00346?sect=spo&list=rank&cate=interest"
+},
+{
+    "title": "\"이강인이 언제 스타다운 모습 보인 적 있나\"…2도움하고도 이런 소리 듣다니, 西 매체 \"PSG 벤치 출신, 앞으로도 그럴 일 없을 거야\"",
+    "company": "베스트일레븐",
+    "image": "https://news.nateimg.co.kr/orgImg/be/2026/12/19/315023_247418_426.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02325?sect=spo&list=rank&cate=interest"
 },
 {
     "title": "美도 주목한 삼성 디아즈 계약, 전 경기 출전에 129타점인데 '20만 달러 삭감'…국제적 이목 집중",
@@ -918,16 +1032,10 @@
     "newsURL": "https://m.news.nate.com/view/20261219n01026?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "아스톤 빌라 꺾은 39세 감독이 K리그에 온다…'HERE WE GO' 로마노 \"포항 스틸러스와 합의\"",
-    "company": "인터풋볼",
-    "image": "https://news.nateimg.co.kr/orgImg/fb/2026/12/19/701005_837241_408.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00636?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'맙소사' 맨체스터 유나이티드 진짜 안 풀린다! 1월 '레프트백 보강' 빨간불…뉴캐슬-풀럼 모두 매각 거부, 英 매체 \"어려움 겪을 것\" 전망",
-    "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121821551253350_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02773?sect=spo&list=rank&cate=interest"
+    "title": "'무실점!' 김민재 '선발+90분 풀타임' 활약 바이에른 뮌헨, 베르더 브레멘 2-0 제압···'3경기 만에 승리'[분데스·리뷰]",
+    "company": "스포츠경향",
+    "image": "https://news.nateimg.co.kr/orgImg/kz/2026/12/19/news-p.v1.20261022.2255885c4bc349138e2acf8a48679f06_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02384?sect=spo&list=rank&cate=interest"
 },
 {
     "title": "'아내의 두 마디, 첫 메이저 우승을 낳았다' 청룡장 부부의 위엄 \"7살 아들도 볼링 좋아하죠\"",
@@ -936,124 +1044,16 @@
     "newsURL": "https://m.news.nate.com/view/20261219n05725?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "'충격 또 충격' 메이웨더, 2조 넘게 벌고도 절체절명의 위기…파산 임박설 와중에 채권자 8명으로 늘어 '총액 255억 넘겨'",
-    "company": "스포탈코리아",
-    "image": "https://news.nateimg.co.kr/orgImg/sk/2026/12/19/2025052909553798536_2927418_5013.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07183?sect=spo&list=rank&cate=interest"
+    "title": "아스톤 빌라 꺾은 39세 감독이 K리그에 온다…'HERE WE GO' 로마노 \"포항 스틸러스와 합의\"",
+    "company": "인터풋볼",
+    "image": "https://news.nateimg.co.kr/orgImg/fb/2026/12/19/701005_837241_408.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00636?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "삼성이 日 요미우리 이겼다! 마타 영입전 승리는 라이온즈…일본서 수준급 투구→잦은 부상 극복 관건 (종합)",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/18/1797578085173026.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n24898?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'와' 韓 센터백 인기 진짜 미쳤다! 맨체스터 유나이티드 포함 9개 구단 관심이라니…그럼에도 바이에른 뮌헨 계약 연장 고려",
+    "title": "'김민재가 실수하고 김민재가 해결했다'…브레멘전 무실점, 역습 저지 능력 극찬",
     "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026120906260513734_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05830?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"일본에서 하던 대로는 한국에 전혀 안 통한다\" 한일전 1-3 완패에 충격받은 日 특급 유망주…실력 차이 인정",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191022779477_6b25dddf60840.jpeg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07737?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "구본혁과 완전히 겹치는데…LG는 도대체 왜, 1할대 박민을 데려왔을까",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001110800085201.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07340?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"한국 안 가!\" 논란의 사이영상 투수, 또 대형사고…금지 이물질 사용→글러브 검사 후 퇴장",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797651974438869.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07172?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "초대박! 정말 '한국 오타니' 탄생하나…\"주전 유격수도, 선발투수도 가능하다\" 韓 특급 이도류 유망주에게 쏟아진 호평",
-    "company": "스포탈코리아",
-    "image": "https://news.nateimg.co.kr/orgImg/sk/2026/12/19/2025052909553797823_2926192_1220.jpeg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00634?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "뮐러의 밴쿠버, 뉴잉글랜드 꺾고 MLS컵 첫 우승",
-    "company": "뉴스1",
-    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271846_high.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08636?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"김혜성 2027년 사실상 계약 마지막 시즌\" ML 통산 OPS 0.679…트레이드 꿈 깨라? 내년 전망이 어둡다",
-    "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026032910435177648_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01562?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "'13억 공중분해' 1년도 안 지났는데, 삼성 이번에도 '리스크' 감수했다…'160km' 우완의 미래, 매닝일까 폰세일까",
-    "company": "스포탈코리아",
-    "image": "https://news.nateimg.co.kr/orgImg/sk/2026/12/19/2025052909553790272_2926525_5010.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06622?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"멋있으면서도 귀엽다\" 日 열도 사로잡은 31세 미녀 테니스 선수…청순미 발산하더니 이번엔 탄탄한 건강미→매니지먼트 계약까지 체결 \"새로운 길을 개척하고 있는 셈\" 호평",
-    "company": "스포티비뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025785_2055356_1654.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n00037?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"이강인, 그리즈만 축구화나 닦을 수준\" 선 넘은 스페인의 모욕…그런데 마냥 흘려들을 수만은 없는 이유",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612181923774681_6b250df792f19.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00708?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "이제는 말할 수 있다, 최형우 왜 캠프부터 '우승' 확신했나…확실한 비대칭 전력 있었다 \"KIA·왕조 삼성과 비교해도 완벽\"",
-    "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026110815574868006_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00346?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"건강한 모습으로 야구장에서 만나요\" 107억 토종 에이스, 소아병동 찾아 특별한 연말 선물",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612181047773327_6b2490ce203c6.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00175?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "UFC 13위 \"황인수 한국 미들급 넘버원\"",
-    "company": "MK스포츠",
-    "image": "https://news.nateimg.co.kr/orgImg/aa/2026/12/19/news-p.v1.20261219.17217c8d456c437a9b79ece2b695de0d_P1.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n04924?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "천소윤 치어리더 '무결점 미모'[엑's HD포토]",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797593977891473.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02876?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "\"66세 남성이 날 임신시키겠다며\"…27세 올림픽 2관왕 女 스타, '전화 207통' 스토킹에 공포→재판까지 원점으로 '날벼락'",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797609027091538.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00633?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "유세빈 치어리더 '군살 없는 몸매'[엑's HD포토]",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797593977074240.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02869?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "천소윤 치어리더 '쇄골미인'[엑's HD포토]",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797639781833587.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04568?sect=spo&list=rank&cate=interest"
-},
-{
-    "title": "이래서 평생 못 펴는 손가락 감수했나, 종신 두산으로 남은 사나이의 진심…\"앞으로도 저는 여전히, 두산 정수빈입니다\"",
-    "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121814181681623_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04759?sect=spo&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121910244890775_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07379?sect=spo&list=rank&cate=interest"
 },
 {
     "title": "이현중의 진심 \"병역 혜택 없어도 금메달 따고 싶었다\"…오직 대한민국 위해 뛰었다, 마줄스 감독을 위해서도",
@@ -1062,34 +1062,52 @@
     "newsURL": "https://m.news.nate.com/view/20261219n04127?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "\"(1년 뒤 FA)골치 아플 필요 없죠, 챙겨 주시면 되니까요\" 나성범이 KIA에 뼈 있는 한마디…120타점 못한 건 반성",
-    "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026102920564802015_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05531?sect=spo&list=rank&cate=interest"
+    "title": "\"66세 남성이 날 임신시키겠다며\"…27세 올림픽 2관왕 女 스타, '전화 207통' 스토킹에 공포→재판까지 원점으로 '날벼락'",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797609027091538.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00633?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "'무실점!' 김민재 '선발+90분 풀타임' 활약 바이에른 뮌헨, 베르더 브레멘 2-0 제압···'3경기 만에 승리'[분데스·리뷰]",
-    "company": "스포츠경향",
-    "image": "https://news.nateimg.co.kr/orgImg/kz/2026/12/19/news-p.v1.20261022.2255885c4bc349138e2acf8a48679f06_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02384?sect=spo&list=rank&cate=interest"
+    "title": "'와' 홍창기급 출루머신! 현역 빅리거가 한국행이라니…NC 타선 구세주 등장! 직장폐쇄의 행운인가",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191108776306_6b25e93d5d2cd.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06736?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "결별 알려지자마자…김충재 '언팔', 정은채는 팔로우 그대로",
-    "company": "머니투데이",
-    "image": "https://news.nateimg.co.kr/orgImg/mt/2026/12/19/mt_1797654665139_710697_0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07535?sect=ent&list=rank&cate=interest"
+    "title": "'또' 이강인 아틀레티코 대위기, '대체불가 핵심' 단 1개월 안에 떠나나…\"PSG·첼시 관심 표명\"",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121913065545917_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07929?sect=spo&list=rank&cate=interest"
 },
 {
-    "title": "이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '깜짝'",
-    "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121914515584814_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08457?sect=ent&list=rank&cate=interest"
+    "title": "'얼짱' 유혜주, 둘째 출산 후 달라진 외모 의식했나…통통한 볼에 \"띵띵\"",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121918292871280_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10775?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "'39살' 스테파니 남친, 무려 62살 美돌싱? 8년 지인→6년 열애史 공개",
+    "title": "'이혼설 부인' 박성광♥이솔이, 데이트 투샷 포착됐다…서로 어깨 기대고 다정",
     "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026122001001115500085722.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08514?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026122001001129700086962.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10558?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'불법 업소 논란' 대성, 310억 논현동 빌딩 9년 만에 3배 '껑충'…약 960억 추산 [RE:뷰]",
+    "company": "TV리포트",
+    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/65d597a8-8571-488b-99ed-ef3785a843d1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10930?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "송혜교, '천천히 강렬하게'인데 왜 '더글로리' 문동은이 보일까 ",
+    "company": "마이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121914540592580_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08558?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'50세' 김희선, 공주 같은 비주얼에 반전 발언…\"오빠 여기 나이트 같아\" (놀뭐)",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797674271657875.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10827?sect=ent&list=rank&cate=interest"
 },
 {
     "title": "'가난 코스프레 논란' 도경완, 결국 입 열었다…\"형편 맞게 구매하는 것, 너그러이 봐달라\" [엑's 이슈]",
@@ -1098,238 +1116,22 @@
     "newsURL": "https://m.news.nate.com/view/20261219n08538?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "'이혼설' 29기 정숙♥영철, 6개월 전 '주말부부' 답변 재조명…\"분노분노\"",
-    "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121913484858677_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08107?sect=ent&list=rank&cate=interest"
+    "title": "'고졸' 이영지, 영어 말하기 시험 최고등급 받았다 \"오픽 AL, 자랑 맞음\"",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001127700086771.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10353?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "\"발 디딜 틈도 없어\" 핼쑥해진 백종원 포착, 라방 키고 소통…韓 떠나 美서 승승장구",
-    "company": "헤럴드뮤즈",
-    "image": "https://news.nateimg.co.kr/orgImg/hm/2026/12/19/news-p.v1.20261219.3e27b75036df4fba88383e1de663b934_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07667?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "단역 배우 위해 조용히 자리 내줬다…3년 만에 미담 전해진 '톱 여배우' 정체",
+    "title": "김민 이어 또…'장나라 오빠' 장성원, 한밤중 도로변서 직접 진화→큰불 막았다 [RE:스타]",
     "company": "TV리포트",
-    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/1004d575-e4e2-4062-a527-1979dbe6db3b.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06617?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/00a355ac-a3c7-446a-a50e-652517c66fe1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11189?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "도경완, 이러니 얼굴 변했구나…\"징그러워서 가까이 못가, 점 여러 개 제거했다\" (도장TV)",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797654631882443.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07851?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "리센느 원이, 무리했나…건강 이상으로 스케줄 불참 \"충분한 휴식 필요\"(전문)",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191201771426_6b25f6486f96f.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06770?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "\"크리스마스 당일에…\" 윤남노, 거듭된 '되팔이'에 초강경 대응 예고",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001113600085571.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08057?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "최화정, 크리스마스 케이크 가격만 '310만 원'→신라호텔 제품에도 '냉정한 입맛' [RE:뷰]",
+    "title": "'변호사' 양나래, \"요즘 이혼 사유 1위? 불륜 아닌 돈 문제\"…배우자 몰래 투자→가정 파탄 ('옥문아')",
     "company": "TV리포트",
-    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/14821173-e6d4-4e0c-8c6d-35592cda07d0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06978?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "거미, 건강 이상설 '핼쑥' 유령신부 얼굴 뒤에는 \"일과 육아, 몸 축나는 기분\"(채널조정석)",
-    "company": "뉴스엔",
-    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612191037512110_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05945?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "\"여기가 오스카 같다\"…주지훈도 놀란 '핑계고' 시상식, 역대급 출연진 총출동",
-    "company": "MHN스포츠",
-    "image": "https://news.nateimg.co.kr/orgImg/hs/2026/12/19/68244c49-3e59-4981-a818-c573b5fb6173.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05134?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'이나영♥' 원빈 '16년 공백' 미스터리 풀렸다…\"8년 사이 3배 시세 차익\" [Oh!쎈 이슈]",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612190933770141_6b25d737708d4.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05078?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'조진웅 노편집' 시그널2, 범죄 피해자 보호와 지원에 팔 걷고 나섰다…뒤늦게 알려져",
-    "company": "뉴스엔",
-    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612191142432110_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06727?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "\"강동원 살짝 닮고~\" 역주행에 '진짜' 강동원 등판…\"베스티 감사합니다\"",
-    "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121910152478910_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05463?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "이혜영, 핵심 비껴간 입장문으로 논란 종결? '40억 대위변제' 밝혀야",
-    "company": "스포티비뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025864_2055556_7157.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06521?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "의사♥40세 개그우먼, 결혼한다…'하관운명설' 반응 폭발 \"닮았나요?\"",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001098100084291.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02506?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "서예지, 예전 얼굴 싹 사라졌네…완전히 달라진 분위기",
-    "company": "헤럴드뮤즈",
-    "image": "https://news.nateimg.co.kr/orgImg/hm/2026/12/19/news-p.v1.20261218.9241b7e750f1482a83dad4911ad65e1a_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03962?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'1월 결혼' 량하♥김희 청첩장 입수 \"단점 알지만…더 괜찮은사람 찾을자신 없어\"",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191130773248_6b25f20640a34.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n06610?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "유깻잎, 1년 6개월 만에 가슴 재수술 후기 \"10000% 만족, 모양도 진짜 예뻐\"",
-    "company": "뉴스엔",
-    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612190801452310_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04193?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'염증 뒤덮은' 민낯 깐 이정재, \"뷰티 인플루언서 됐네\"vs\"진정성\" 엇갈린 시선 [Oh!쎈 이슈]",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191416777173_6b261542d21ef.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08231?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "\"트럭 세차, 조세호 맞아?\" 1억짜리 명품 사던 '조세호'…백수 되더니 '결국'",
-    "company": "헤럴드뮤즈",
-    "image": "https://news.nateimg.co.kr/orgImg/hm/2026/12/19/news-p.v1.20261218.316946ed65424b23883f240c36aa2500_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04553?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'임세령 ♥' 이정재, 초췌하고 박살난 피부 '심각'…이 정도인 줄 몰랐다 ",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612190720776922_6b25b2aa41826.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03121?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "던, 6년 공개 열애 끝 결별하더니 달라진 이상형…\"요즘은 웃긴 사람 좋아해\"",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001099900084391.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01858?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'43세 모태솔로' 장한나, 눈 얼마나 높길래…\"지식 부족한 남자 용납 못 해\"",
-    "company": "스포츠서울",
-    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/19/news-p.v1.20261219.8a3d9a35c3354682905131d4bcaef3ea_P1.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n01902?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "유재석·유연석 또 쉬어간다…'틈만나면,' 내년 1월 시즌5 마무리",
-    "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121901164524340_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01767?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "김정현 MBC 아나, 자사 공개 비판…\"당연한 이야기를 못하나요?\" ",
-    "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121902143385386_l.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n00627?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "29기 정숙 \"父 또 섬망 증세\" 걱정 가득…영철 이혼설 언급 없었다",
-    "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/tn_1797640985690_106463_0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04569?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "얼굴은 거상수술, 복근은 선명…46세 배윤정 \"운동만으론 쉽지 않았다\"",
-    "company": "스포츠서울",
-    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/19/news-p.v1.20261218.9b4e1c400c984120810e380e4f51853a_P1.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n02478?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "레이디제인, ♥10세 연하 임현태가 사준 2700만원 시계 자랑 \"오늘이 제일 저렴\"",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001102100084711.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04003?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "박하선, 하차 한 달만 확 달라진 얼굴→성형 의혹 사전 차단…\"중국식 메이크업\" [RE:스타]",
-    "company": "TV리포트",
-    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/fab40b65-733c-4057-bdb5-d921efe01be0.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n04037?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "17년 전 '꽃남' 윤지후 재소환했다가…김현중, 달라진 창법에 시끌→'최준' 언급까지",
-    "company": "TV리포트",
-    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/22ef4b86-89c5-498b-bd18-4f24d4bff70c.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07256?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "\"할많하않\" 하정우, 갑자기 유부초밥 사진 왜 올리나했는데…그다운 새신랑 '인증'",
-    "company": "헤럴드경제",
-    "image": "https://news.nateimg.co.kr/orgImg/hr/2026/12/19/news-p.v1.20261219.973e5cc72baa4c259f9e1d32712c705f_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05130?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'하정우♥' 차정원, 결혼 후 첫 웨딩 화보…어마어마한 다이아 알 크기",
-    "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121911020740595_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06311?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "\"비행기가 콘서트장이냐\"…기내서 BTS 응원 구호 외친 여성 비난 쇄도",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001106200084931.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05436?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "김구라, 방송 중 화내는 이유 밝혔다 \"인성이 잘못된 것도 있지만…\"",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026122001001113000085531.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07809?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "권해효, 불륜에 임산부 외면까지…장나라가 15년 전부터 알고 있던 '천사 판사'의 민낯 [★밤TV]",
-    "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121900360271493_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02081?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'홍콩댁' 강수정 맞아? \"돼지야\" 악플에 뿔났다…20대로 확 변신!",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612190022772722_6b2551e093fd5.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00339?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "블랙핑크 리사, 전세계 보유한 집 3채-외제차 페라리 3대…이서진 미국으로 초대(비서진)",
-    "company": "뉴스엔",
-    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612190321286110_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01642?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "이창섭, 젠슨 황 사임 후 엔비디아 매일 샀다…\"주식 손해 잘 안 봐\"",
-    "company": "뉴시스",
-    "image": "https://news.nateimg.co.kr/orgImg/ns/2026/12/19/NISI20261219_0002324415_web.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02086?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "\"차 파손 심각\" 이서진, 한지민과 여행 중 렌터카 사고에 무릎 꿇었다 (그사친)",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001101100084421.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03148?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "또 실수?…지드래곤, 치어리더 영상에 '좋아요' 빛삭→이주은 등판까지",
-    "company": "TV리포트",
-    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/18/cc1524a3-6971-4b76-bf4d-ba3bb69cdf66.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n23658?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/44557f9d-c9c1-42af-98e9-c73ff8b40493.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10437?sect=ent&list=rank&cate=interest"
 },
 {
     "title": "서예지 '8등신도 부족한 9등신 비율'",
@@ -1338,196 +1140,388 @@
     "newsURL": "https://m.news.nate.com/view/20261219n08285?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "'대박이'가 벌써 중학생이라니…이동국네 오 남매 폭풍 성장→누나들과 '이산가족 상봉' [RE:스타]",
-    "company": "TV리포트",
-    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/e0469d78-1ec1-44ba-affb-b0ed00589e43.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08180?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "29기 정숙, 이혼설엔 침묵…남편 소식 없이 부친 투병 근황만 [MD★스타]",
-    "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121910074362200_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05114?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "\"잠든 사이 와장창\"…브브걸 민영, 깨진 유리 파편 가득한 아찔한 자택 사고 공개 [RE:스타]",
-    "company": "TV리포트",
-    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/a345dfba-11fe-4f1b-855b-30a59eef342a.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n07575?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "정은채·김충재, '결별' 시그널 있었다…SNS 언팔→세달전 '좋아요'도 '뚝'[Oh!쎈 이슈]",
+    "title": "남희석 아내 \"치과 그만둘까\" 울컥…서울대이대 약대고대 합격 딸의 14년 전 과거 ",
     "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/18/202612181620772837_6b24e82075377.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n24809?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191657770442_6b263b41d7015.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n10049?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "'아옳이♥' 한의사 김형배, 수영장 복근+대흉근 사진 공개 후 근황",
+    "title": "정형돈, GD 번호 스스로 삭제했다…\"지용이도 모를 것\" 무슨 사연?",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001117700085841.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09057?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'47세' 유민상, 솔로인 이유 \"요즘 여성분들은 자기관리 된 남자 원해\" (독박)",
+    "company": "iMBC연예",
+    "image": "https://news.nateimg.co.kr/orgImg/iz/2026/12/19/530b6856-fda6-44ac-a3d5-b403f0cf434c.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11094?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "단역 배우 위해 조용히 자리 내줬다…3년 만에 미담 전해진 '톱 여배우' 정체",
+    "company": "TV리포트",
+    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/1004d575-e4e2-4062-a527-1979dbe6db3b.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06617?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "방탄소년단 7인, '뉴욕 지하철 폭행 사망' 재키 량 애도…\"무분별한 폭력에 희생돼선 안 돼\"",
+    "company": "스포츠경향",
+    "image": "https://news.nateimg.co.kr/orgImg/kz/2026/12/19/news-p.v1.20261219.3f824191f04749c081cbecfae27fb979_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n09089?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"진짜 허니제이 맞아?\"…센 언니 벗고 '청순모드' 파격 변신",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001120700086081.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09711?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "이다해♥세븐 첫딸, '영국 아기' 소리 듣는 이유…공개된 사진 보니 '깜짝'",
     "company": "마이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121516113372313_l.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01711?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121914515584814_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08457?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "잘 만나던 ★커플들 왜?…임지연·이도현→정은채·김충재 잇단 결별 ",
-    "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121815372021167_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02026?sect=ent&list=rank&cate=interest"
+    "title": "'불륜 의혹→이혼' 양홍원, 차 안서 담배 피우고 랩…마이웨이 근황",
+    "company": "마이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121915455214703_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09128?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "'손나은 동생' 손새은, ♥임찬규와 오늘 부부 된다…\"안 올 것 같던 날\"",
+    "title": "이혜영, 핵심 비껴간 입장문으로 논란 종결? '40억 대위변제' 밝혀야",
+    "company": "스포티비뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025864_2055556_7157.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06521?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"내 인기는 거품이었던 거야\" 쌈디, 콘서트 티켓 판매 부진…기안84의 폭포 전설",
     "company": "스포츠서울",
-    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/19/news-p.v1.20261219.8953b880ae0e4881b1a16848aa802d5b_P1.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n02332?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/19/news-p.v1.20261219.dbac586948404f07a47d50e2588fb977_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n11142?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "카리나 가고 '산타 안유진' 왔다…혀 빼꼼 매혹적인 란제리룩으로 섹시美",
-    "company": "헤럴드뮤즈",
-    "image": "https://news.nateimg.co.kr/orgImg/hm/2026/12/18/news-p.v1.20261218.78aab797cc354f8781a4e4812b2e98ab_P1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n26522?sect=ent&list=rank&cate=interest"
+    "title": "고우림 \"댄스 챌린지 후 아내 김연아, 애잔한 눈빛으로 봐\"(불후의 명곡)",
+    "company": "스포츠월드",
+    "image": "https://news.nateimg.co.kr/orgImg/sw/2026/12/19/20261219506298.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11014?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "이태성♥류효영, 커플링 맞추고 기습 입맞춤까지…핑크빛 기류 절정",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/18/2026121801001096500084191.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n29881?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "홍현희, 전구 번쩍이는 트리 치마 입고 '핑계고' 등장 \"감전될 뻔했다\"",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001106000084921.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05404?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'하정우♥' 차정원, 웨딩 화보 공개…면사포 쓴 새신부의 자태",
-    "company": "MHN스포츠",
-    "image": "https://news.nateimg.co.kr/orgImg/hs/2026/12/19/3711a021-1096-49aa-8a9a-3e7a324e7af2.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06044?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "남편 조정석 이벤트 없는 이유 \"♥거미가 싫어해, 꽃도 왜 샀냐고\"(채널조정석)",
-    "company": "뉴스엔",
-    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612191034152110_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05783?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "박은영, 딸 초호화 돌잔치 예고했다…\"금비녀에 실크 드레스 입을 것, 엄마를 위한 날\" (알콩달콩)",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797645736471485.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05972?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'최정훈과 열애' 한지민, 이서진과 스킨십 \"절대 싫어\" 거부 \"'이산' 때 실체 몰라\"(그사친)",
-    "company": "뉴스엔",
-    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/18/202612182003416110_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n30789?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "서예지 '눈앞에서 보면 이런 느낌'[엑's HD포토]",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797658866443561.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08315?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "서예지 '손바닥만한 얼굴 인증'",
-    "company": "티브이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/tv/2026/12/19/1797658943_1814070.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n08350?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "안선영, 직각 어깨·잘록 허리 눈길…다이어트 비결은",
-    "company": "뉴시스",
-    "image": "https://news.nateimg.co.kr/orgImg/ns/2026/12/19/NISI20261218_0002323660_web.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00054?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "베스티, 13년 만 시상식 무대 후 '역대급 감동'…\"행복하게 해주셔서 감사해요\"→전현무 깜짝 난입해 '손키스' ('가요대축제')",
-    "company": "MHN스포츠",
-    "image": "https://news.nateimg.co.kr/orgImg/hs/2026/12/18/8dc1f461-52f9-4217-8e1c-4829ea40837a.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n29424?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "하정우♥차정원 결혼한 날, 모델 부부 탄생…게바라♥홍보현, 연예계 웨딩데이 (종합)",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612181814775884_6b2537814f8f6.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n03035?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "이정재, 민낯 이 정도였어…? 피부 트러블 공개→\"인스타 공구 같아\" 엇갈린 반응",
-    "company": "TV리포트",
-    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/18/8d10b9bf-215a-4cec-b2bf-5158869e34f8.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n24714?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "장영란, 눈 성형만 4번→달라진 미모에 \"나 참 이뻐졌다\"…만족감 [RE:스타]",
-    "company": "TV리포트",
-    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/ed0be35d-24a2-4212-b6c1-770016ca5386.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06259?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "장한나 \"연애해 본 적이 없어요\"…김광규의 연애 질문에 뜻밖의 고백 ('비서진')",
-    "company": "MHN스포츠",
-    "image": "https://news.nateimg.co.kr/orgImg/hs/2026/12/19/ed023838-f7e6-4ea3-b153-b0475a258711.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00386?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'마약 자숙→복귀' 정석원, 불안감 털어놨다…\"♥백지영 경험으로 조언\"",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001110400085181.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06885?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "거미, 만삭 몸으로 ♥조정석 쫓아다녔다…역대급 내조 \"식구만 많아졌다\"",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001097800084272.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01485?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "바쁜 조정석, 육아도 못 하는데 \"그 와중에 ♥거미는 콘서트 준비, 미안하다\"(채널조정석)",
-    "company": "뉴스엔",
-    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612191033252110_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05719?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "유호정, '동서' 조미령과 팔짱 끼고 활짝…이재룡 첫 공판 한 달여 뒤 공개된 근황",
+    "title": "유재석도 몰랐던 존박 결혼, 딸이 벌써 세 살 \"지금 아신 분들도 계실 거예요\"",
     "company": "MK스포츠",
-    "image": "https://news.nateimg.co.kr/orgImg/aa/2026/12/19/news-p.v1.20261219.528115ef572a4d56ac694d0e1fa4f844_P1.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n04196?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/aa/2026/12/19/news-p.v1.20261219.a70af1f05de144c5aec61e6658abdfa6_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10612?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "46세 구성환, 아침부터 약만 한 움큼…혈압약에 식도염약까지 \"먹는 걸 조절하라고\" [★밤TView]",
+    "title": "\"강동원 살짝 닮고~\" 역주행에 '진짜' 강동원 등판…\"베스티 감사합니다\"",
     "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121900080481157_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00218?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121910152478910_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05463?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "함익병, 의사인데 건강검진 안 받는다 \"뭐가 있는지 몰라\" (에스더TV)",
+    "title": "\"여기가 오스카 같다\"…주지훈도 놀란 '핑계고' 시상식, 역대급 출연진 총출동",
+    "company": "MHN스포츠",
+    "image": "https://news.nateimg.co.kr/orgImg/hs/2026/12/19/68244c49-3e59-4981-a818-c573b5fb6173.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05134?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "임영웅, 하정우 결혼식에 뜨자 '술렁'…어떤 인연이길래? [이슈 돋보기]",
     "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797590052222325.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n02935?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797601824656297.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10728?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "고은아, 동안 시술로 얼굴 달라졌다…코 수술은 의사도 만류 \"무리 있다\"",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001099800084381.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01766?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'핑계고 대상 후보' 윤경호, 이다희 꿈 샀다…\"여기가 오스카\" 주지훈도 휘둥그레",
+    "title": "리센느 원이, 무리했나…건강 이상으로 스케줄 불참 \"충분한 휴식 필요\"(전문)",
     "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191015776980_6b25def89ca52.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n05449?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191201771426_6b25f6486f96f.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06770?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "만 65세 함익병, 의사인데 건강 검진 NO \"동안 비결? 밥 잘 먹고 잠 잘 자는 것\"",
-    "company": "뉴스엔",
-    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612190811032310_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06440?sect=ent&list=rank&cate=interest"
+    "title": "의사♥40세 개그우먼, 결혼한다…'하관운명설' 반응 폭발 \"닮았나요?\"",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001098100084291.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02506?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "한지민, 성당서 이서진 위해 기도 \"곧 환갑, 철들게 해주세요\"(그사친)",
+    "title": "김정현 MBC 아나, 자사 공개 비판…\"당연한 이야기를 못하나요?\" ",
+    "company": "마이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121902143385386_l.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n00627?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'천천히 강렬하게' 이제야 좀 볼만한데, 떠나간 시청자 잡기엔 글쎄 ",
+    "company": "티브이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/tv/2026/12/19/181814049.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04345?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'39살' 스테파니 남친, 무려 62살 美돌싱? 8년 지인→6년 열애史 공개",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026122001001115500085722.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08514?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"설현 연기 잘하네\"…연기력 논란 꼬리표 뗐다 [엑's 이슈]",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797613817538431.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02270?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'이혼설' 29기 정숙♥영철, 6개월 전 '주말부부' 답변 재조명…\"분노분노\"",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121913484858677_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08107?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "문채원, 결혼하더니 더 단아해졌네…신혼 6개월 차 미모 [MD★스타]",
+    "company": "마이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121918551042613_l.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n10788?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'1월 결혼' 량하♥김희 청첩장 입수 \"단점 알지만…더 괜찮은사람 찾을자신 없어\"",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191130773248_6b25f20640a34.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n06610?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'이나영♥' 원빈 '16년 공백' 미스터리 풀렸다…\"8년 사이 3배 시세 차익\" [Oh!쎈 이슈]",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612190933770141_6b25d737708d4.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05078?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "이창섭, 젠슨 황 사임 후 엔비디아 매일 샀다…\"주식 손해 잘 안 봐\"",
+    "company": "뉴시스",
+    "image": "https://news.nateimg.co.kr/orgImg/ns/2026/12/19/NISI20261219_0002324415_web.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02086?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "결별 알려지자마자…김충재 '언팔', 정은채는 팔로우 그대로",
+    "company": "머니투데이",
+    "image": "https://news.nateimg.co.kr/orgImg/mt/2026/12/19/mt_1797654665139_710697_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07535?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "박하선, 하차 한 달만 확 달라진 얼굴→성형 의혹 사전 차단…\"중국식 메이크업\" [RE:스타]",
+    "company": "TV리포트",
+    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/fab40b65-733c-4057-bdb5-d921efe01be0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04037?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"바빠 죽겠는데 XX\" 바비킴, 곽범 '깐족' 모창에 욕설 내뱉고 자리 이탈 [RE:뷰]",
+    "company": "TV리포트",
+    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/ea2f02f6-05dd-44a1-b1be-5cfd33393cbf.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09774?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "유깻잎, 1년 6개월 만에 가슴 재수술 후기 \"10000% 만족, 모양도 진짜 예뻐\"",
     "company": "뉴스엔",
-    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/18/202612182004156110_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n30788?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612190801452310_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04193?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "권민아, 영상통화 이벤트 당일 취소 \"건강 문제…새벽에 생긴 일 당혹스러워\"",
+    "company": "스포티비뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025887_2055637_5302.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10794?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "서예지, 예전 얼굴 싹 사라졌네…완전히 달라진 분위기",
+    "company": "헤럴드뮤즈",
+    "image": "https://news.nateimg.co.kr/orgImg/hm/2026/12/19/news-p.v1.20261218.9241b7e750f1482a83dad4911ad65e1a_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n03962?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"제 형편에 맞게?\"…120억 집·25만원 통장·318만원 시계, 도경완 해명의 간극 차이",
+    "company": "스포츠서울",
+    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/19/news-p.v1.20261219.eb9a761fd01a48678178278f14fbe5f5_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n10597?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "박수홍 딸 재이 맞아? '히메컷' 변신에 난리 났다",
+    "company": "마이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121918175921954_l.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10571?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"발 디딜 틈도 없어\" 핼쑥해진 백종원 포착, 라방 키고 소통…韓 떠나 美서 승승장구",
+    "company": "헤럴드뮤즈",
+    "image": "https://news.nateimg.co.kr/orgImg/hm/2026/12/19/news-p.v1.20261219.3e27b75036df4fba88383e1de663b934_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07667?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"너무 잘한다\" 거미 '인디안 인형처럼' 칼군무에 유재석도 기립박수 ('놀면뭐하니')",
+    "company": "스타투데이",
+    "image": "https://news.nateimg.co.kr/orgImg/tt/2026/12/19/news-p.v1.20261219.8ffa2d4c781543a3b743e7856c01c482_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10905?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "태연 \"오빠, 군대서도 동생 자랑 안 해…내가 직접 밝혔다\"('도시여자대피소2')",
+    "company": "셀럽미디어",
+    "image": "https://news.nateimg.co.kr/orgImg/ab/2026/12/19/1797648953_532888.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06581?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "트루디♥이대은, 5번째 결혼기념일에 뜨거운 입맞춤 \"사랑해\" ",
+    "company": "뉴스1",
+    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8272035_high.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11166?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "기안84, 상의 탈의하고 王자 복근 공개…43세에도 철저한 자기관리",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001129900086982.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10872?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"차라리 걸그룹이나 하지\" 발연기 논란 '설현' 어떻길래…결국 '머쓱'",
+    "company": "헤럴드뮤즈",
+    "image": "https://news.nateimg.co.kr/orgImg/hm/2026/12/19/news-p.v1.20261219.1f18477a127c4ada86b40f5e66cbfd61_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09986?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "결혼설 줄줄이…7년 열애 강타♥정유미→도끼♥이하이까지, 연예계 '술렁' ",
+    "company": "TV리포트",
+    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/390335bc-4c39-4a34-8001-b95bfb3bb0f3.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10044?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "정형돈, 지드래곤 연락처 삭제…왜? \"너무 이용해먹어\" 속사정",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612191802775994_6b26543c4ad89.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10787?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"장래희망 의사\"…'서울대 합격' 남희석 딸, 중2 때 이미 미적분 끝냈다",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001103800084801.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04522?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'박성광과 이혼설' 이솔이 \"언젠간 이별 마주하겠지만…\" 펀치 사망 소식에 씁쓸",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121918105852688_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10576?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "서울대 붙고도 고민…'3관왕' 남희석 딸부터 신동엽·오정태·김대희까지, 개그맨 2세들의 '놀라운 성적표'",
+    "company": "스포츠서울",
+    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/19/news-p.v1.20261219.c84e4d35490344d2a8659d5a7e2be46d_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n04711?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'김창열 빼고 앨범' 냈던 이하늘, 불화설 끝?…\"잘되면 좋죠\" 돌연 신곡 홍보",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001128500086851.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10488?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"크리스마스 당일에…\" 윤남노, 거듭된 '되팔이'에 초강경 대응 예고",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001113600085571.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08057?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"할많하않\" 하정우, 갑자기 유부초밥 사진 왜 올리나했는데…그다운 새신랑 '인증'",
+    "company": "헤럴드경제",
+    "image": "https://news.nateimg.co.kr/orgImg/hr/2026/12/19/news-p.v1.20261219.973e5cc72baa4c259f9e1d32712c705f_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05130?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'놀면 뭐하니' 로이킴, 록커 강산에로 깜짝 변신 \"이렇게 긴장된 건 데뷔 후 처음\" ",
+    "company": "스포츠투데이",
+    "image": "https://news.nateimg.co.kr/orgImg/st/2026/12/19/19_1104502_92022.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10791?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "원빈·이나영 부부, 청담동 빌딩 8년 만에 약 432억원 추산…3배 가까운 시세 차익",
+    "company": "티브이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/tv/2026/12/19/1797669223_1814082.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10228?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'조진웅 노편집' 시그널2, 범죄 피해자 보호와 지원에 팔 걷고 나섰다…뒤늦게 알려져",
+    "company": "뉴스엔",
+    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612191142432110_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06727?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "최화정, 크리스마스 케이크 가격만 '310만 원'→신라호텔 제품에도 '냉정한 입맛' [RE:뷰]",
+    "company": "TV리포트",
+    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/14821173-e6d4-4e0c-8c6d-35592cda07d0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06978?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'서울대·고대·이대 합격' 미미미누 만났던 남희석 딸 \"의대 붙어 출연해달라\" 과거 방송 이목",
+    "company": "뉴스엔",
+    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612190800162110_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04256?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"미션 포기할게요\" 日 최고 인기 남돌, 보아 앞 '돌발 행동' 나선 이유?",
+    "company": "스포츠경향",
+    "image": "https://news.nateimg.co.kr/orgImg/kz/2026/12/19/news-p.v1.20261219.fbde7272e89d41e8b42263797e408511_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n10516?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "레이디제인, ♥10세 연하 임현태가 사준 2700만원 시계 자랑 \"오늘이 제일 저렴\"",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001102100084711.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04003?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "존박에 복수 예고 십센치, 선우정아 섭외 초강수…앞만 보고 노래하는 이소라 재현(놀뭐)",
+    "company": "뉴스엔",
+    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612191757146110_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10826?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'차정원♥' 하정우, 유부남 된 게 얼마나 좋으면…첫 공식석상서도 유부초밥",
+    "company": "마이데일리",
+    "image": "https://news.nateimg.co.kr/orgImg/my/2026/12/19/2026121918344720166_l.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n11021?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "OST퀸 거미, 하하 허경환과 토끼춤이라니…김희선 \"안 웃고 대단\"(놀뭐)",
+    "company": "뉴스엔",
+    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612191757336110_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10893?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "29기 정숙 \"父 또 섬망 증세\" 걱정 가득…영철 이혼설 언급 없었다",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/tn_1797640985690_106463_0.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n04569?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "구성환 여태 텀블러로 쓴 노재원 선물, 도시락통 진실에 충격 \"왜 이리 양 적어\"(나혼산)",
+    "company": "뉴스엔",
+    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612191741386110_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10312?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "\"차 파손 심각\" 이서진, 한지민과 여행 중 렌터카 사고에 무릎 꿇었다 (그사친)",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001101100084421.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n03148?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'노동 착취 논란' 헤이지니, 중고거래 앱 사기당했다…\"아기 책을? 분노\"",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121915484295437_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09706?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "역대급 '인형 미모' 홍수아…40세 나이 잊게 만든 '대륙 여신' 자태",
+    "company": "스포츠경향",
+    "image": "https://news.nateimg.co.kr/orgImg/kz/2026/12/19/news-p.v1.20261219.780053ff02894a88941bde53f053b107_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10635?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "주지훈 \"핑계고 시상식, 오히려 여기가 오스카\"(뜬뜬)",
+    "company": "뉴스엔",
+    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612191420022310_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09780?sect=ent&list=rank&cate=interest"
 },
 {
     "title": "'하정우♥'차정원, 엄청난 다이아 웨딩링에 면사포까지…결혼식에서 이런 느낌? ",
@@ -1536,10 +1530,22 @@
     "newsURL": "https://m.news.nate.com/view/20261219n05614?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "백진희 \"라면? 4등분 쪼개고, 짜장면도 잘라서 먹어\"…제작진 '경악' (지니이즈백)",
+    "title": "'홍콩댁' 강수정 맞아? \"돼지야\" 악플에 뿔났다…20대로 확 변신!",
     "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/18/202612181936774030_6b25115f3e2b1.png",
-    "newsURL": "https://m.news.nate.com/view/20261218n28413?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612190022772722_6b2551e093fd5.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00339?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "고현정, 55세 맞아? 긴 생머리로 뽐낸 독보적 동안 미모 ",
+    "company": "뉴스1",
+    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271987_high.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10642?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "거미, 건강 이상설 '핼쑥' 유령신부 얼굴 뒤에는 \"일과 육아, 몸 축나는 기분\"(채널조정석)",
+    "company": "뉴스엔",
+    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612191037512110_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n05945?sect=ent&list=rank&cate=interest"
 },
 {
     "title": "'굿파트너2' 김혜윤, 불륜 엄마 '사색' 만든 한마디…\"판사 만나더니 법 배웠나 봐?\"",
@@ -1548,129 +1554,129 @@
     "newsURL": "https://m.news.nate.com/view/20261219n00162?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "'57세' 엄정화, 마흔 앞두고 마음고생…\"나 이제 여자로서 끝인가?\" (엄메이징)",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797608995628539.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n01540?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'하정우♥' 차정원, 결혼 전 들은 다정한 한마디…\"있는 그대로 꾸미지 말고\"",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001108500085061.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06100?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "장한나 \"'예술의전당' 사장 취임 전, 자료 7천페이지 학습\"…완벽주의 끝판왕 ('비서진')",
-    "company": "OSEN",
-    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612190107776860_6b255d04a2713.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n03087?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'신랑수업2' 김요한, 오연희 아침 8시에 돌려보낸다는데…예비 장모님은 \"합격\"",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/18/1797597040545914.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n29682?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'대상 후보' 윤경호, '핑계고' 시상식서 이다희와 길몽 거래 포착…기운 받을까 [RE:뷰]",
-    "company": "TV리포트",
-    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/19/e0da2394-d4df-4c14-85cf-4beeb3b7a0b2.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n06097?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'백윤식 며느리' 정시아, 20년간 반포살이 \"18년째 반포맘\" (정시아아시정)",
-    "company": "엑스포츠뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/18/1797592829198118.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n28753?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "백발에 한복 입은 '환갑' 변영주…허지웅 \"놀리러 갔다가 울었다\"",
-    "company": "스포츠조선",
-    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001101900084701.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n03860?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "유깻잎, 가슴 재수술로 되찾은 자신감…\"남들에게 보여지고 싶었던 거 NO, 내 만족\" [★해시태그]",
-    "company": "엑스포츠뉴스",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n05415?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "류효영, ♥이태성에 기습 뽀뽀→\"내 자기 해\" (신랑수업2)",
-    "company": "스포츠동아",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n03432?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "이혜영 '40억 빚더미' 쏘아올린 '남겨서' 영상 100만뷰, 이상민은 \"제작진도 소명해야\" 입장",
+    "title": "블랙핑크 리사, 전세계 보유한 집 3채-외제차 페라리 3대…이서진 미국으로 초대(비서진)",
     "company": "뉴스엔",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n06955?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/nn/2026/12/19/202612190321286110_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n01642?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "\"'둠스데이'에 왜 날 뺐나\"…'닉 퓨리' 사무엘 L. 잭슨, 마블 향해 작심 발언",
-    "company": "마이데일리",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n05997?sect=ent&list=rank&cate=interest"
+    "title": "도경완, 이러니 얼굴 변했구나…\"징그러워서 가까이 못가, 점 여러 개 제거했다\" (도장TV)",
+    "company": "엑스포츠뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/xs/2026/12/19/1797654631882443.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n07851?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "'연하 의사♥' 맹승지, 결혼도 전에 얼굴이 판박이…남매라 해도 믿겠네",
-    "company": "스포츠경향",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n06359?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "145억→432억, 3배 가까이 뛰었다…원빈♥이나영, 조용히 거둔 부동산 '대박'",
-    "company": "TV리포트",
-    "image": "https://news.nateimg.co.kr/orgImg/tr/2026/12/18/2271fa3a-a100-4fe9-84a7-a7d2b64926ea.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n22754?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "'예술의전당 수뇌부' 장한나, 이서진 '돌발 행동'에 촌철살인 (비서진)",
-    "company": "티브이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/tv/2026/12/19/1797608756_1814051.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261219n00354?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "\"나 답게 살고 싶어\" 故 윤석화, 뇌종양에도 항암 거부→3년 만 별세 '벌써 1년' [RE:멤버]",
-    "company": "TV리포트",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n00174?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "이정재, 화장품 론칭 후 망가진 피부 상태 공개…\"사업 광고하냐\" 냉담 ",
-    "company": "스포츠투데이",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n05970?sect=ent&list=rank&cate=interest"
-},
-{
-    "title": "54세 이정재 진짜 맞아? 피부 트러블 최악 \"6개월 고통\" 모습 보니",
+    "title": "'하정우♥' 차정원, 결혼 후 첫 웨딩 화보…어마어마한 다이아 알 크기",
     "company": "스타뉴스",
-    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/18/2026121818524195102_1.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n27656?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121911020740595_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n06311?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "하정우 '혈색 좋은 새신랑 얼굴'",
+    "title": "얼굴은 거상수술, 복근은 선명…46세 배윤정 \"운동만으론 쉽지 않았다\"",
+    "company": "스포츠서울",
+    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/19/news-p.v1.20261218.9b4e1c400c984120810e380e4f51853a_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n02478?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "정연, 배우 전향 후…캐주얼부터 패딩까지 화보 같은 비주얼 [MHN:피드]",
+    "company": "MHN스포츠",
+    "image": "https://news.nateimg.co.kr/orgImg/hs/2026/12/19/c68bdd0e-d4d4-4870-ae3e-93dae1014a5d.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09931?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "이다희, 흰 꽃 장식 블랙 홀터넥 드레스 입고 인형 비주얼 [MHN:피드]",
+    "company": "MHN스포츠",
+    "image": "https://news.nateimg.co.kr/orgImg/hs/2026/12/19/97336e46-b0bd-4f2f-a3c0-c6012d762f51.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n10442?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "이태성♥류효영, 커플링 맞추고 기습 입맞춤까지…핑크빛 기류 절정",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/18/2026121801001096500084191.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261218n29881?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "던, 6년 공개 열애 끝 결별하더니 달라진 이상형…\"요즘은 웃긴 사람 좋아해\"",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026121901001099900084391.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n01858?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "권해효, 불륜에 임산부 외면까지…장나라가 15년 전부터 알고 있던 '천사 판사'의 민낯 [★밤TV]",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121900360271493_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n02081?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "'43세 모태솔로' 장한나, 눈 얼마나 높길래…\"지식 부족한 남자 용납 못 해\"",
+    "company": "스포츠서울",
+    "image": "https://news.nateimg.co.kr/orgImg/sp/2026/12/19/news-p.v1.20261219.8a3d9a35c3354682905131d4bcaef3ea_P1.png",
+    "newsURL": "https://m.news.nate.com/view/20261219n01902?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "로이킴, '놀뭐' 95 서울가요제 대상…김민석 금상·미나미 인기스타상 ",
+    "company": "스포츠투데이",
+    "image": "https://news.nateimg.co.kr/orgImg/st/2026/12/19/19_1104504_94405.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11090?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "역시 이영애, 가죽 미니스커트 각선미 '깜짝'…55세 애둘맘 맞아?",
+    "company": "스포티비뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/su/2026/12/19/1025893_2055641_2397.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n11063?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "이지아, 롯데월드 회전목마 안 옮겼다니 말 갈기 색까지 물었다",
+    "company": "MK스포츠",
+    "image": "https://news.nateimg.co.kr/orgImg/aa/2026/12/19/news-p.v1.20261219.25302eeef85648e1a3c255bcdd1670ec_P1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00508?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "이하늘·정재용, 김창열 없이 'DOC' 컴백…'불화설' 직접 입 열었다 (종합)",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612190729772827_6b25b72a55031.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n03443?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "하정우♥차정원 이어 또 결혼 소식…양기웅♥박채연 1월 결혼 \"30대에 시작된 첫사랑\"",
+    "company": "스포츠조선",
+    "image": "https://news.nateimg.co.kr/orgImg/sc/2026/12/19/2026122001001123800086402.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n09038?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "베스티, 13년 만 시상식 무대 후 '역대급 감동'…\"행복하게 해주셔서 감사해요\"→전현무 깜짝 난입해 '손키스' ('가요대축제')",
+    "company": "MHN스포츠",
+    "image": "https://news.nateimg.co.kr/orgImg/hs/2026/12/18/8dc1f461-52f9-4217-8e1c-4829ea40837a.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261218n29424?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "故 윤석화, 오늘(19일) 1주기…오보 혼선 속 끝내 별세 알린 '1세대 연극배우' [MHN:그날]",
+    "company": "MHN스포츠",
+    "image": "https://news.nateimg.co.kr/orgImg/hs/2026/12/19/c893cbeb-9cbf-427f-9062-4de8c2251590.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n01544?sect=ent&list=rank&cate=interest"
+},
+{
+    "title": "서예지 '손바닥만한 얼굴 인증'",
     "company": "티브이데일리",
-    "image": "https://news.nateimg.co.kr/orgImg/tv/2026/12/18/1797582062_1814030.jpg",
-    "newsURL": "https://m.news.nate.com/view/20261218n25157?sect=ent&list=rank&cate=interest"
+    "image": "https://news.nateimg.co.kr/orgImg/tv/2026/12/19/1797658943_1814070.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n08350?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "손나은, 야구선수 제부 맞는다…손새은♥임찬규, 5년 열애 끝 오늘(19일) 결혼 [엑's 투데이]",
-    "company": "엑스포츠뉴스",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n03812?sect=ent&list=rank&cate=interest"
+    "title": "46세 구성환, 아침부터 약만 한 움큼…혈압약에 식도염약까지 \"먹는 걸 조절하라고\" [★밤TView]",
+    "company": "스타뉴스",
+    "image": "https://news.nateimg.co.kr/orgImg/tn/2026/12/19/2026121900080481157_1.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00218?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "설경구, 톰 크루즈 제쳤다…'가능한 사랑'으로 美 비평가협회 첫 남우주연상",
-    "company": "스타투데이",
-    "image": "https://news.nateimg.co.kr/orgImg/tt/2026/12/19/news-p.v1.20261219.633771c142624b72a06483ffa827475c_P1.png",
-    "newsURL": "https://m.news.nate.com/view/20261219n04686?sect=ent&list=rank&cate=interest"
+    "title": "노재원 \"13살 차 구성환과 친구 역…처음 보고 놀랐다\"",
+    "company": "뉴스1",
+    "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/19/8271497_high.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n00336?sect=ent&list=rank&cate=interest"
 },
 {
-    "title": "'건강 이상 無' 차주영, 블랙 오픈숄더 드레스 자태…뼈말라 라인 속 고혹美",
-    "company": "뉴스엔",
-    "image": "",
-    "newsURL": "https://m.news.nate.com/view/20261219n06948?sect=ent&list=rank&cate=interest"
+    "title": "'임세령 ♥' 이정재, 초췌하고 박살난 피부 '심각'…이 정도인 줄 몰랐다 ",
+    "company": "OSEN",
+    "image": "https://news.nateimg.co.kr/orgImg/pt/2026/12/19/202612190720776922_6b25b2aa41826.jpg",
+    "newsURL": "https://m.news.nate.com/view/20261219n03121?sect=ent&list=rank&cate=interest"
 }
 ]
